@@ -1,0 +1,7 @@
+team.notefold.DeviceFlowTest:..............
+team.notefold.PerformanceTest:..
+team.notefold.StorageTest:.........
+
+Time: 43.516
+
+OK (25 tests)

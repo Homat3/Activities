@@ -1,0 +1,379 @@
+12-27 10:11:28.467  9479  9493 I TestRunner: started: localParseFailureOffersCloudWithoutCompletingGuides(team.notefold.DeviceFlowTest)
+12-27 10:11:28.570  9479  9493 W FileTestStorage: Output properties is not supported.
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: enableTracing failed. You may need to upgrade your androidx.tracing:tracing version
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: java.lang.NoSuchMethodError: No static method forceEnableAppTracing()V in class Landroidx/tracing/Trace; or its super classes (declaration of 'androidx.tracing.Trace' appears in /data/app/~~vCFGCru90WHG5sl1oYU62w==/team.notefold.dev-IfZjj59mFvgUnsqywzwSmA==/base.apk!classes8.dex)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.platform.tracing.AndroidXTracer.enableTracing(AndroidXTracer.java:57)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<init>(Tracing.java:53)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<clinit>(Tracing.java:49)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule.providesTracing(BaseLayerModule.java:1)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.providesTracing(BaseLayerModule_ProvidesTracingFactory.java:1)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:1)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:2)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:1)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:2)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:6)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.DaggerBaseLayerComponent$BaseLayerComponentImpl.idlingResourceRegistry(DaggerBaseLayerComponent.java:1)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.espresso.Espresso.<clinit>(Espresso.java:3)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.compose.ui.test.EspressoLink_androidKt.runEspressoOnIdle(EspressoLink.android.kt:92)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.compose.ui.test.EspressoLink.runUntilIdle(EspressoLink.android.kt:79)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:326)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-27 10:11:28.576  9479  9493 E AndroidXTracer: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2597)
+12-27 10:11:28.576  9479  9493 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-27 10:11:28.589  9479  9479 D EventInjectionStrategy: Creating injection strategy with input manager.
+12-27 10:11:28.592  9479  9479 I am.notefold.dev: hiddenapi: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+12-27 10:11:28.595  9479  9479 I am.notefold.dev: hiddenapi: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+12-27 10:11:28.595  9479  9479 I am.notefold.dev: hiddenapi: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+12-27 10:11:28.605  9479  9479 I am.notefold.dev: hiddenapi: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+12-27 10:11:28.605  9479  9479 I am.notefold.dev: hiddenapi: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+12-27 10:11:28.605  9479  9479 I am.notefold.dev: hiddenapi: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+12-27 10:11:28.607  9479  9493 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@9fa8aa8]
+12-27 10:11:28.626  9479  9493 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-27 10:11:28.642   707  2382 I system_server: AssetManager2(0x74012ecba558) locale list changing from [] to [en-US]
+12-27 10:11:28.645   707  2382 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@90133c5c does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-27 10:11:28.694   554   573 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-27 10:11:28.705  4865  4865 W SplitSelectStateCtor: Missing session instanceIds
+12-27 10:11:28.706  4865  4865 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-27 10:11:28.710  7323  7346 I ndroid.systemui: AssetManager2(0x74012ecaca98) locale list changing from [] to [en-US]
+12-27 10:11:28.767   554   554 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-27 10:11:28.778  9479  9479 I am.notefold.dev: AssetManager2(0x74012ec620d8) locale list changing from [] to [en-US]
+12-27 10:11:28.820  9479  9479 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@e347ed9 in: PRE_ON_CREATE
+12-27 10:11:28.820  9479  9479 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-27 10:11:28.873  9479  9479 D CompatChangeReporter: Compat change id reported: 309578419; UID 10221; state: ENABLED
+12-27 10:11:28.883  9479  9479 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-27 10:11:28.978  9479  9499 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-27 10:11:28.981  9479  9499 I EGL_emulation: Opening libGLESv2_emulation.so
+12-27 10:11:28.989  9479  9499 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 10:11:28.997  9479  9479 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@e347ed9 in: CREATED
+12-27 10:11:28.997  9479  9479 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=team.notefold.MainActivity@e347ed9
+12-27 10:11:28.998  9479  9479 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@e347ed9 in: STARTED
+12-27 10:11:28.998  9479  9479 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=team.notefold.MainActivity@e347ed9
+12-27 10:11:29.010  9479  9479 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@e347ed9 in: RESUMED
+12-27 10:11:29.011  9479  9479 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=team.notefold.MainActivity@e347ed9
+12-27 10:11:29.016  9479  9479 D CompatChangeReporter: Compat change id reported: 352594277; UID 10221; state: ENABLED
+12-27 10:11:29.051  9479  9479 D CompatChangeReporter: Compat change id reported: 349153669; UID 10221; state: ENABLED
+12-27 10:11:29.066  9479  9479 W HWUI    : Unknown dataspace 0
+12-27 10:11:29.212  4865  4865 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-27 10:11:29.215  4865  4865 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-27 10:11:29.439  9479  9479 W am.notefold.dev: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-27 10:11:29.439  9479  9479 W am.notefold.dev: Common causes for lock verification issues are non-optimized dex code
+12-27 10:11:29.439  9479  9479 W am.notefold.dev: and incorrect proguard optimizations.
+12-27 10:11:29.443  9479  9479 W am.notefold.dev: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-27 10:11:29.443  9479  9479 W am.notefold.dev: Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-27 10:11:29.443  9479  9479 W am.notefold.dev: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-27 10:11:29.443  9479  9479 W am.notefold.dev: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-27 10:11:29.798  9479  9483 I am.notefold.dev: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-27 10:11:29.817   707  2351 D WifiNl80211Manager: Scan result ready event
+12-27 10:11:29.818   707  2351 D WifiNative: Scan result ready event
+12-27 10:11:29.829  7745  7753 I WifiScanner: onFullResults
+12-27 10:11:29.852   707  1070 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-27 10:11:29.887   554   574 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10221 pid=0
+12-27 10:11:29.887   554   574 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10221 => denied (769 us)
+12-27 10:11:29.888   554   573 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10221 pid=9479
+12-27 10:11:29.888   554   573 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10221 => denied (182 us)
+12-27 10:11:29.888   554   574 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10221 pid=0
+12-27 10:11:29.888   554   574 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10221 => denied (39 us)
+12-27 10:11:29.888   554   573 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10221 pid=9479
+12-27 10:11:29.888   554   573 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10221 => denied (183 us)
+12-27 10:11:29.888   554   573 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10221 pid=9479
+12-27 10:11:29.888   554   573 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10221 => denied (161 us)
+12-27 10:11:29.888   554   574 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10221 pid=0
+12-27 10:11:29.888   554   574 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10221 => denied (365 us)
+12-27 10:11:30.944  9479  9511 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#0) as ready
+12-27 10:11:30.945  9479  9511 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivity]#1) as ready
+12-27 10:11:30.945   707  2351 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10221 pid=0
+12-27 10:11:30.945   707  2351 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10221 => denied (226 us)
+12-27 10:11:30.946   707  2351 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10221 pid=0
+12-27 10:11:30.946   707  2351 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10221 => denied (63 us)
+12-27 10:11:30.946   707  2351 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10221 pid=0
+12-27 10:11:30.946   707  2351 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10221 => denied (21 us)
+12-27 10:11:30.953   707   736 I ActivityTaskManager: Displayed team.notefold.dev/team.notefold.MainActivity for user 0: +2s313ms
+12-27 10:11:31.150  9479  9479 I Choreographer: Skipped 121 frames!  The application may be doing too much work on its main thread.
+12-27 10:11:31.173   707   864 I ImeTracker: team.notefold.dev:cfdd5e93: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 10:11:31.180  9479  9490 I HWUI    : Davey! duration=2063ms; Flags=1, FrameTimelineVsyncId=178713, IntendedVsync=795436223455, Vsync=795452890121, InputEventId=0, HandleInputStart=795466071718, AnimationStart=795466072558, PerformTraversalsStart=795466073464, DrawStart=796295406428, FrameDeadline=795452890121, FrameStartTime=795466065822, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=796342480021, SyncStart=796342777992, IssueDrawCommandsStart=796343233949, SwapBuffers=797323121140, FrameCompleted=797499675568, DequeueBufferDuration=13000, QueueBufferDuration=24660492, GpuCompleted=797499533692, SwapBuffersCompleted=797499675568, DisplayPresentTime=0, CommandSubmissionCompleted=797323121140,
+12-27 10:11:31.185  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:31.245  9479  9479 I ImeTracker: team.notefold.dev:cfdd5e93: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:31.248  4865  4865 D BaseDepthController: setSurface:
+12-27 10:11:31.248  4865  4865 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-27 10:11:31.248  4865  4865 D BaseDepthController: 	mBaseSurface: null
+12-27 10:11:31.249  4865  4865 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-27 10:11:31.275  4865  4865 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-27 10:11:31.275  4865  4865 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+12-27 10:11:31.275  4865  4865 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+12-27 10:11:31.275  4865  4865 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+12-27 10:11:31.314  4865  4865 D StatsLog: LAUNCHER_ONSTOP
+12-27 10:11:31.343  7745  7753 I FontLog : (REDACTED) Received query %s, URI %s
+12-27 10:11:31.347  7745  7753 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-27 10:11:31.350  4865  4865 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-27 10:11:31.365  7323  7346 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@3c09ea0
+12-27 10:11:31.395  7745  7753 I FontLog : (REDACTED) Fetch %s end status %s
+12-27 10:11:31.414  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-27 10:11:31.432   707  1284 I ImeTracker: system_server:198bd4eb: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-27 10:11:31.434   707   739 I ImeTracker: system_server:198bd4eb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:11:31.506  7745  7753 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-27 10:11:31.528  7745  7753 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-27 10:11:31.542  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-27 10:11:31.543  8257  8257 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [kig->ilu, kig->lux, kig->gkl, kig->ilu, kig->ilu, kig->ilu, kig->fro, kig->ijm, kig->imt, kig->ilu, kig->ilu, kig->khg, kig->fcb, kig->fef, kig->jvb, kig->ilu, kig->jnx, kig->ilu, kig->ilu, kig->ilu, kig->ilu, kig->ilu, kig->ilu, kig->ilu, kig->khc] takes 27ms
+12-27 10:11:31.563  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 10:11:31.576  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-27 10:11:31.623  4865  4871 W System  : A resource failed to call release.
+12-27 10:11:31.623  4865  4871 W System  : A resource failed to call release.
+12-27 10:11:31.623  4865  4871 W System  : A resource failed to call release.
+12-27 10:11:31.623  4865  4871 W System  : A resource failed to call release.
+12-27 10:11:31.623  4865  4871 W System  : A resource failed to call release.
+12-27 10:11:31.623  4865  4871 W System  : A resource failed to call release.
+12-27 10:11:32.217  1341  1613 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-27 10:11:32.242  9479  9479 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-27 10:11:32.242  9479  9479 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-27 10:11:32.572  9479  9479 I Choreographer: Skipped 45 frames!  The application may be doing too much work on its main thread.
+12-27 10:11:32.814  7745  9418 W WakeLock: GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+12-27 10:11:32.814  7745  9418 W WakeLock: GCM_HB_ALARM counter does not exist
+12-27 10:11:32.847  9479  9488 I HWUI    : Davey! duration=992ms; Flags=0, FrameTimelineVsyncId=179202, IntendedVsync=798169556679, Vsync=798919556649, InputEventId=0, HandleInputStart=798933351751, AnimationStart=798933358409, PerformTraversalsStart=798934768171, DrawStart=798938551822, FrameDeadline=799019556645, FrameStartTime=798928151121, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=798980018234, SyncStart=798992647132, IssueDrawCommandsStart=798992961029, SwapBuffers=799084726002, FrameCompleted=799175082756, DequeueBufferDuration=6018, QueueBufferDuration=411352, GpuCompleted=799174991737, SwapBuffersCompleted=799175082756, DisplayPresentTime=0, CommandSubmissionCompleted=799084726002,
+12-27 10:11:32.929  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:32.933  9479  9479 I ImeTracker: team.notefold.dev:9e006a62: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-27 10:11:32.936  9479  9479 I ImeTracker: team.notefold.dev:9e006a62: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:33.680  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:33.682  9479  9479 I ImeTracker: team.notefold.dev:bf534dbb: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-27 10:11:33.683  9479  9479 I ImeTracker: team.notefold.dev:bf534dbb: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:33.720  9479  9479 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-27 10:11:33.720  9479  9479 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-27 10:11:34.028  9479  9520 D ProfileInstaller: Installing profile for team.notefold.dev
+12-27 10:11:34.105   707   864 I ImeTracker: team.notefold.dev:f08eac9e: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 10:11:34.114  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-27 10:11:34.115  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-27 10:11:34.114   707  2375 I ImeTracker: system_server:5aedb21f: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-27 10:11:34.117   707   739 I ImeTracker: system_server:5aedb21f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:11:34.139  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 10:11:34.144  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-27 10:11:34.313  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:34.313  9479  9479 I ImeTracker: team.notefold.dev:f08eac9e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:34.443  9479  9479 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@bfbf457
+12-27 10:11:34.482  9479  9499 D HWUI    : endAllActiveAnimators on 0x74019ecc4b80 (UnprojectedRipple) with handle 0x74009eca1850
+12-27 10:11:34.549   707   864 I ImeTracker: team.notefold.dev:9065342d: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 10:11:34.553  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-27 10:11:34.559  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-27 10:11:34.563   707  2375 I ImeTracker: system_server:5ae20b6a: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-27 10:11:34.564  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 10:11:34.568   707   739 I ImeTracker: system_server:5ae20b6a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:11:34.578  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-27 10:11:34.618  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:34.619  9479  9479 I ImeTracker: team.notefold.dev:9065342d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:34.998  7857  7891 I Finsky  : [85] WM::SCH: Logging work initialize for 12-1
+12-27 10:11:35.012  7857  7891 I Finsky  : [85] WM::SCH: Logging work initialize for 37-10
+12-27 10:11:35.023  7857  7894 I Finsky  : [88] SCH: Scheduling phonesky job Id: 12-1, CT: 1798366284762, Constraints: [{ L: 15000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-27 10:11:35.028  7857  7899 I Finsky  : [91] SCH: Scheduling 1 system job(s)
+12-27 10:11:35.029  7857  7899 I Finsky  : [91] SCH: Scheduling system job Id: 9353, L: 4734, D: 54920313, C: false, I: false, N: 1
+12-27 10:11:35.045  7857  7896 I Finsky  : [89] SCH: Scheduling phonesky job Id: 37-10, CT: 1798366284856, Constraints: [{ L: 0, D: 0, C: CHARGING_NONE, I: IDLE_NONE, N: NET_NONE, B: BATTERY_ANY }, { L: 0, D: 0, C: CHARGING_NONE, I: IDLE_NONE, N: NET_NONE, B: BATTERY_ANY }]
+12-27 10:11:35.049  7857  7888 I Finsky  : [82] [ContentSync] finished, scheduled=true
+12-27 10:11:35.055  7857  7897 I Finsky  : [90] SCH: Scheduling 1 system job(s)
+12-27 10:11:35.055  7857  7897 I Finsky  : [90] SCH: Scheduling expedited system job 9352
+12-27 10:11:35.075  7857  7857 I Finsky  : [2] SCH: job service start with id 9352.
+12-27 10:11:35.091  7857  9382 I Finsky  : [194] SCH: Satisfied jobs for 9352 are: 37-10
+12-27 10:11:35.102  7857  9522 I Finsky  : [205] SCH: Job 37-10 starting
+12-27 10:11:35.104  7857  7857 I Finsky  : [2] WM::SCH: Logging work start for 37-10
+12-27 10:11:35.108  7857  7857 I Finsky  : [2] Received an install/uninstall event for package team.notefold.dev
+12-27 10:11:35.117  7857  7857 I Finsky  : [2] SCH: jobFinished: 37-10. TimeElapsed: 16ms.
+12-27 10:11:35.121  7857  7857 I Finsky  : [2] WM::SCH: Logging work end for 37-10
+12-27 10:11:35.127  7857  7896 I Finsky  : [89] Not an active Cubes user. Ignoring package install/uninstall event.
+12-27 10:11:35.143  7857  7899 I Finsky  : [91] SCH: Scheduling phonesky job Id: 26-1414141414, CT: 1798365955408, Constraints: [{ L: 900000, D: 1800000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_NONE, B: BATTERY_ANY }]
+12-27 10:11:35.155  7857  7896 I Finsky  : [89] SCH: Scheduling 1 system job(s)
+12-27 10:11:35.156  7857  7896 W JobInfo : Job 'com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain#9361' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 10:11:35.156  7857  7896 I Finsky  : [89] SCH: Scheduling system job Id: 9361, L: 560252, D: 1460252, C: false, I: false, N: 0
+12-27 10:11:35.158   707  2375 W JobInfo : Job 'com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain#9361' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 10:11:35.167  7857  9522 I Finsky  : [205] SCH: job service finished with id 9352.
+12-27 10:11:35.173  7857  7857 I Finsky  : [2] Memory trim requested to level 40
+12-27 10:11:35.174  7857  7857 I Finsky  : [2] Flushing in-memory image cache
+12-27 10:11:35.174  7857  7857 I Finsky  : [2] Flushing in-memory Lottie composition cache
+12-27 10:11:35.331  9479  9479 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-27 10:11:35.331  9479  9479 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-27 10:11:35.457   707  1076 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-27 10:11:35.457   707  1076 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-27 10:11:35.457   707  1076 D InetDiagMessage: Destroyed live tcp sockets for uids={10104} in 1ms
+12-27 10:11:36.157  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:36.159  9479  9479 I ImeTracker: team.notefold.dev:a069e714: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-27 10:11:36.160  9479  9479 I ImeTracker: team.notefold.dev:a069e714: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:36.236  9479  9483 I am.notefold.dev: Compiler allocated 6999KB to compile void team.notefold.ui.ShellKt$NoteFold$1.invoke(androidx.compose.runtime.Composer, int)
+12-27 10:11:36.384  9479  9479 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-27 10:11:36.384  9479  9479 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-27 10:11:36.644   707   864 I ImeTracker: team.notefold.dev:7841a56b: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 10:11:36.651  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:36.652  9479  9479 I ImeTracker: team.notefold.dev:7841a56b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:36.661  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-27 10:11:36.664   707  1284 I ImeTracker: system_server:ce9c13f9: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-27 10:11:36.667  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-27 10:11:36.668  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 10:11:36.669   707   739 I ImeTracker: system_server:ce9c13f9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:11:36.679  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-27 10:11:36.752  9479  9479 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@bce3b7d
+12-27 10:11:36.762  9479  9499 D HWUI    : endAllActiveAnimators on 0x74019ed3fd60 (UnprojectedRipple) with handle 0x74009ecb31c0
+12-27 10:11:36.819   707   864 I ImeTracker: team.notefold.dev:26f49629: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 10:11:36.819  9479  9479 D InsetsController: hide(ime(), fromIme=false)
+12-27 10:11:36.820  9479  9479 I ImeTracker: team.notefold.dev:26f49629: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 10:11:36.824  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-27 10:11:36.831   707  1284 I ImeTracker: system_server:40fa7c3b: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-27 10:11:36.836  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-27 10:11:36.838  8257  8257 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 10:11:36.840   707   739 I ImeTracker: system_server:40fa7c3b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:11:36.845  8257  8257 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-27 10:11:36.912   707  1284 I system_server: AssetManager2(0x74012ecbb1d8) locale list changing from [] to [en-US]
+12-27 10:11:36.915   707  1284 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@91c814fb does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-27 10:11:36.927  7323  7346 I ndroid.systemui: AssetManager2(0x74012ecaf978) locale list changing from [] to [en-US]
+12-27 10:11:36.930   554   574 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-27 10:11:36.930  9479  9479 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@e347ed9 in: PAUSED
+12-27 10:11:36.930  9479  9479 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=team.notefold.MainActivity@e347ed9
+12-27 10:11:36.946   707   739 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@91c814fb does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-27 10:11:36.948   554   554 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.965   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.966   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.967   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.968   707   739 W IPCThreadState: Sending oneway calls to frozen process.
+12-27 10:11:36.971   479   479 D Zygote  : Forked child process 9524
+12-27 10:11:36.996  9524  9524 I tefold.dev.test: Late-enabling -Xcheck:jni
+12-27 10:11:37.028  7323  7339 I ndroid.systemui: AssetManager2(0x74012eca6058) locale list changing from [] to [en-US]
+12-27 10:11:37.040  7323  7339 I ndroid.systemui: AssetManager2(0x74012ecb7998) locale list changing from [] to [en-US]
+12-27 10:11:37.050  9524  9524 I tefold.dev.test: Using CollectorTypeCMC GC.
+12-27 10:11:37.051  9524  9524 W tefold.dev.test: Unexpected CPU variant for x86: x86_64.
+12-27 10:11:37.051  9524  9524 W tefold.dev.test: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-27 10:11:37.063  1454  1463 I adbd    : jdwp connection from 9524
+12-27 10:11:37.084  9524  9524 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-27 10:11:37.157  9524  9524 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-27 10:11:37.168  9524  9524 D nativeloader: Configuring clns-9 for other apk /system/framework/android.test.mock.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~wS6AviOAHqFblZYHS_7HKw==/team.notefold.dev.test-9jNo-VjsLA3xy6h9yAf3eA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/team.notefold.dev.test
+12-27 10:11:37.177  9524  9524 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-27 10:11:37.184  9524  9524 D nativeloader: Configuring clns-10 for other apk /system/framework/android.test.runner.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~wS6AviOAHqFblZYHS_7HKw==/team.notefold.dev.test-9jNo-VjsLA3xy6h9yAf3eA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/team.notefold.dev.test
+12-27 10:11:37.228  9524  9524 D nativeloader: Configuring clns-11 for other apk /data/app/~~wS6AviOAHqFblZYHS_7HKw==/team.notefold.dev.test-9jNo-VjsLA3xy6h9yAf3eA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~wS6AviOAHqFblZYHS_7HKw==/team.notefold.dev.test-9jNo-VjsLA3xy6h9yAf3eA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/team.notefold.dev.test
+12-27 10:11:37.237  9524  9524 D CompatChangeReporter: Compat change id reported: 202956589; UID 10222; state: ENABLED
+12-27 10:11:37.248  9524  9524 I tefold.dev.test: AssetManager2(0x74012ec56558) locale list changing from [] to [en-US]
+12-27 10:11:37.274  9524  9524 V GraphicsEnvironment: Currently set values for:
+12-27 10:11:37.274  9524  9524 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-27 10:11:37.274  9524  9524 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-27 10:11:37.274  9524  9524 V GraphicsEnvironment: team.notefold.dev.test is not listed in per-application setting
+12-27 10:11:37.275  9524  9524 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-27 10:11:37.275  9524  9524 V GraphicsEnvironment: team.notefold.dev.test is not listed in ANGLE allowlist or settings, returning default
+12-27 10:11:37.276  9524  9524 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-27 10:11:37.328  9524  9524 I tefold.dev.test: AssetManager2(0x74012ec53358) locale list changing from [] to [en-US]
+12-27 10:11:37.344  9524  9524 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-27 10:11:37.373  9524  9524 D CompatChangeReporter: Compat change id reported: 279646685; UID 10222; state: ENABLED
+12-27 10:11:37.379  9524  9524 D CompatChangeReporter: Compat change id reported: 309578419; UID 10222; state: ENABLED
+12-27 10:11:37.389  9524  9524 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-27 10:11:37.408  9524  9538 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-27 10:11:37.412  9524  9538 I EGL_emulation: Opening libGLESv2_emulation.so
+12-27 10:11:37.428  9524  9538 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 10:11:37.439  9524  9524 D CompatChangeReporter: Compat change id reported: 352594277; UID 10222; state: ENABLED
+12-27 10:11:37.460  9524  9524 D CompatChangeReporter: Compat change id reported: 349153669; UID 10222; state: ENABLED
+12-27 10:11:37.468  9524  9524 W HWUI    : Unknown dataspace 0
+12-27 10:11:37.500   554   854 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-27 10:11:37.510  9479  9484 W am.notefold.dev: Cleared Reference was only reachable from finalizer (only reported once)
+12-27 10:11:37.514   554   574 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10222 pid=0
+12-27 10:11:37.514   554   574 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10222 => denied (480 us)
+12-27 10:11:37.514   554   574 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10222 pid=0
+12-27 10:11:37.514   554   574 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10222 => denied (376 us)
+12-27 10:11:37.515   554   574 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10222 pid=0
+12-27 10:11:37.515   554   574 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10222 => denied (475 us)
+12-27 10:11:37.565  9479  9479 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-27 10:11:37.622  9479  9499 D HWUI    : endAllActiveAnimators on 0x74019ec81200 (UnprojectedRipple) with handle 0x74009ec85920
+12-27 10:11:37.628   707  1284 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10222 pid=0
+12-27 10:11:37.629   707  1284 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10222 => denied (1132 us)
+12-27 10:11:37.629   707  1284 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10222 pid=0
+12-27 10:11:37.629   707  1284 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10222 => denied (169 us)
+12-27 10:11:37.629   707  1284 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10222 pid=0
+12-27 10:11:37.629   707  1284 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10222 => denied (19 us)
+12-27 10:11:37.648  4865  4865 D ViewRootImpl: Skipping stats log for color mode
+12-27 10:11:37.651  4865  4865 D StatsLog: LAUNCHER_ONRESUME
+12-27 10:11:37.657  9479  9479 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@e347ed9 in: STOPPED
+12-27 10:11:37.657  9479  9479 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=team.notefold.MainActivity@e347ed9
+12-27 10:11:37.672  4865  4865 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-27 10:11:37.678  4865  4887 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-27 10:11:37.686  1899  2048 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-27 10:11:37.686  1899  2048 I AiAiEcho: EchoTargets:
+12-27 10:11:37.686  1899  2048 I AiAiEcho: Filtered by AiAi flag check:
+12-27 10:11:37.686  1899  2048 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-27 10:11:37.689  1899  2048 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-27 10:11:37.691  1899  2048 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-27 10:11:37.696  4865  4865 D BaseDepthController: setSurface:
+12-27 10:11:37.696  4865  4865 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-27 10:11:37.696  4865  4865 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xc4f3513
+12-27 10:11:37.745  4865  4865 I NotificationListener: Handling notification state refresh for android#0
+12-27 10:11:37.745  4865  4865 I NotificationListener: Handling notification state refresh for com.android.systemui#0
+12-27 10:11:37.746  4865  4865 I NotificationListener: Handling notification state refresh for com.android.vending#0
+12-27 10:11:37.746  4865  4865 I NotificationListener: Handling notification state refresh for com.android.systemui#0
+12-27 10:11:37.761  4865  4865 D SsBaseTemplateCard: No text view can be set up
+12-27 10:11:37.761  4865  4865 D SsBaseTemplateCard: Passed-in item info is null
+12-27 10:11:37.761  4865  4865 D SsBaseTemplateCard: Passed-in item info is null
+12-27 10:11:37.761  4865  4865 D SsBaseTemplateCard: Passed-in item info is null
+12-27 10:11:37.761  4865  4865 I SsBaseTemplateCard: Secondary card pane is null
+12-27 10:11:37.772  9479  9479 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@e347ed9 in: DESTROYED
+12-27 10:11:37.772  9479  9479 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-27 10:11:37.772  9479  9479 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@8640b23
+12-27 10:11:37.782  9479  9479 D ViewRootImpl: Skipping stats log for color mode
+12-27 10:11:37.795  4865  4865 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-27 10:11:37.795  4865  4865 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:22)
+12-27 10:11:37.795  4865  4865 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:11)
+12-27 10:11:37.795  4865  4865 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:339)
+12-27 10:11:37.797  4865  4865 D b/311077782: LauncherAnimationRunner.setAnimation
+12-27 10:11:37.800  9479  9493 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@9fa8aa8]
+12-27 10:11:37.809   707  2351 I ImeTracker: system_server:fdb4bd2d: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-27 10:11:37.830   707   739 I ImeTracker: system_server:fdb4bd2d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 10:11:37.839  7745  8851 E WakeLock: GCM_CONN_ALARM ** IS FORCE-RELEASED ON TIMEOUT ** [CONTEXT service_id=259 ]
+12-27 10:11:37.857  9479  9493 I TestRunner: finished: localParseFailureOffersCloudWithoutCompletingGuides(team.notefold.DeviceFlowTest)

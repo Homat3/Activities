@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="team.notefold.WireContractTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-27T13:57:46" hostname="INFINOMAT" time="0.06">
+  <properties/>
+  <testcase name="questionMatchesBothPlanExamples" classname="team.notefold.WireContractTest" time="0.001"/>
+  <testcase name="rejectsCoercion" classname="team.notefold.WireContractTest" time="0.008"/>
+  <testcase name="rejectsMixedAndEmptyQuestion" classname="team.notefold.WireContractTest" time="0.003"/>
+  <testcase name="supplementalSnapshotOmitsOtherData" classname="team.notefold.WireContractTest" time="0.001"/>
+  <testcase name="clearIsDistinctFromAbsence" classname="team.notefold.WireContractTest" time="0.003"/>
+  <testcase name="oneFieldPatchDoesNotSupplyDefaults" classname="team.notefold.WireContractTest" time="0.001"/>
+  <testcase name="inputCannotBecomeAnInstructionMessage" classname="team.notefold.WireContractTest" time="0.002"/>
+  <testcase name="syntaxAndPayloadBounds" classname="team.notefold.WireContractTest" time="0.005"/>
+  <testcase name="fullProtocolHasOptionalFields" classname="team.notefold.WireContractTest" time="0.003"/>
+  <testcase name="unexpectedAndDuplicatedKeysRejected" classname="team.notefold.WireContractTest" time="0.006"/>
+  <testcase name="planFourFieldsWorkWithoutTitle" classname="team.notefold.WireContractTest" time="0.001"/>
+  <testcase name="invalidDayClockAndEnum" classname="team.notefold.WireContractTest" time="0.006"/>
+  <testcase name="rejectsCredentialsInQuestion" classname="team.notefold.WireContractTest" time="0.002"/>
+  <testcase name="noMalformedFinish" classname="team.notefold.WireContractTest" time="0.004"/>
+  <testcase name="endpointRequiresHttpsWithoutSecrets" classname="team.notefold.WireContractTest" time="0.004"/>
+  <testcase name="missingRequiredFields" classname="team.notefold.WireContractTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

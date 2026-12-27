@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="team.notefold.NetworkTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-27T13:57:34" hostname="INFINOMAT" time="7.827">
+  <properties/>
+  <testcase name="realRetrofitRoundTripTwoTurns" classname="team.notefold.NetworkTest" time="0.799"/>
+  <testcase name="tooLargeBodyIsClosed" classname="team.notefold.NetworkTest" time="0.137"/>
+  <testcase name="retryBound" classname="team.notefold.NetworkTest" time="1.237"/>
+  <testcase name="cacheControlsAndExpiry" classname="team.notefold.NetworkTest" time="0.112"/>
+  <testcase name="actualTimeoutAndRetry" classname="team.notefold.NetworkTest" time="5.023"/>
+  <testcase name="noAutomaticRedirect" classname="team.notefold.NetworkTest" time="0.011"/>
+  <testcase name="supplementHasOnlyPermittedSnapshot" classname="team.notefold.NetworkTest" time="0.014"/>
+  <testcase name="authFailureNotRetriedOrEchoed" classname="team.notefold.NetworkTest" time="0.015"/>
+  <testcase name="noRequestForMissingKey" classname="team.notefold.NetworkTest" time="0.004"/>
+  <testcase name="retryOnlyTransient" classname="team.notefold.NetworkTest" time="0.444"/>
+  <testcase name="malformedResponseIsNotRetried" classname="team.notefold.NetworkTest" time="0.014"/>
+  <testcase name="cancellationStopsPendingCall" classname="team.notefold.NetworkTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[12月 27, 2026 9:57:41 下午 okhttp3.mockwebserver.MockWebServer$SocketHandler handle
+警告: MockWebServer[58633] connection from /127.0.0.1 didn't make a request
+12月 27, 2026 9:57:42 下午 okhttp3.mockwebserver.MockWebServer$SocketHandler handle
+警告: MockWebServer[64139] connection from /127.0.0.1 didn't make a request
+]]></system-err>
+</testsuite>

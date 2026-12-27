@@ -1,0 +1,24 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=NoteFold Beta, O=NoteFold
+Signer #1 certificate SHA-256 digest: 01079f6246af3e57dc5c2364bae8507518d608962c03a5d9cbfb742141e23f41
+Signer #1 certificate SHA-1 digest: 1336aef697371d3b756537a2834a0eb4cba62838
+Signer #1 certificate MD5 digest: 4e83ed8f605ee7999677839af460f9d4
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: a3221fed07e999cc8a07a73b85f72ed529219ad23d5e4cb3a13a1f6691306fd6
+Signer #1 public key SHA-1 digest: 5d4f61dfcbf4df4279a8e43a6ae7035754fee230
+Signer #1 public key MD5 digest: e97589f696b01973cdaf6be562f9ba2d
+package: team.notefold
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+permission: team.notefold.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='team.notefold.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'

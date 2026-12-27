@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_alert
+drawable ic_note
+string app_name
+string reminders
+style AppTheme
+xml data_rules

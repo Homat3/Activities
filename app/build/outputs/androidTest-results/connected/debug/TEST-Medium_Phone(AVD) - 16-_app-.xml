@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="team.notefold.DeviceFlowTest" tests="1" failures="0" errors="0" skipped="0" time="10.819" timestamp="2026-12-27T10:11:40" hostname="localhost">
+  <properties>
+    <property name="device" value="Medium_Phone(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="localParseFailureOffersCloudWithoutCompletingGuides" classname="team.notefold.DeviceFlowTest" time="9.381" />
+</testsuite>

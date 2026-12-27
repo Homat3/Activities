@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="team.notefold.RulesTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-12-27T13:57:42" hostname="INFINOMAT" time="4.257">
+  <properties/>
+  <testcase name="searchAndFilter" classname="team.notefold.RulesTest" time="0.003"/>
+  <testcase name="laterWriteToSameFieldBlocksOldUndoEvenWhenValueMatches" classname="team.notefold.RulesTest" time="0.008"/>
+  <testcase name="relativeDayAndInvalidDay" classname="team.notefold.RulesTest" time="0.003"/>
+  <testcase name="interruptionDoesNotRefabricatePrompt" classname="team.notefold.RulesTest" time="0.001"/>
+  <testcase name="clearEndTime" classname="team.notefold.RulesTest" time="0.001"/>
+  <testcase name="oldValueIsNotTheNewOne" classname="team.notefold.RulesTest" time="0.001"/>
+  <testcase name="overlappingDraftConflict" classname="team.notefold.RulesTest" time="0.002"/>
+  <testcase name="patchAsksPlace" classname="team.notefold.RulesTest" time="0.005"/>
+  <testcase name="questionMustHaveAnAnswer" classname="team.notefold.RulesTest" time="0.002"/>
+  <testcase name="emptyLengthAndUnicode" classname="team.notefold.RulesTest" time="0.004"/>
+  <testcase name="fullSource" classname="team.notefold.RulesTest" time="0.003"/>
+  <testcase name="unknownChangeRequestsDetails" classname="team.notefold.RulesTest" time="0.002"/>
+  <testcase name="evidenceSuppressesInventedFields" classname="team.notefold.RulesTest" time="0.002"/>
+  <testcase name="saveUseCaseDelegatesOnlyAfterConfirmation" classname="team.notefold.RulesTest" time="4.138"/>
+  <testcase name="twoClocksAndRetainedMention" classname="team.notefold.RulesTest" time="0.007"/>
+  <testcase name="twoRoundQuestionAndRestore" classname="team.notefold.RulesTest" time="0.006"/>
+  <testcase name="cleanUndoPreservesLaterIndependentFields" classname="team.notefold.RulesTest" time="0.01"/>
+  <testcase name="formalCancellationOnly" classname="team.notefold.RulesTest" time="0.003"/>
+  <testcase name="exactAndSimilarMatches" classname="team.notefold.RulesTest" time="0.022"/>
+  <testcase name="avoidsDeadlinesAndConflictingTimes" classname="team.notefold.RulesTest" time="0.01"/>
+  <testcase name="dateTimeValidation" classname="team.notefold.RulesTest" time="0.005"/>
+  <testcase name="dayKeepsTimes" classname="team.notefold.RulesTest" time="0.002"/>
+  <testcase name="sourceCannotSilentlyGuessRelevance" classname="team.notefold.RulesTest" time="0.002"/>
+  <testcase name="explicitPlaceAndUnchangedOthers" classname="team.notefold.RulesTest" time="0.001"/>
+  <testcase name="userEditsAreAudited" classname="team.notefold.RulesTest" time="0.003"/>
+  <testcase name="noEmptyUpdate" classname="team.notefold.RulesTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

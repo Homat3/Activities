@@ -230,14 +230,6 @@ fun stepLabel(d:Draft)=when(d.step) {
                     Page.SETTINGS -> if(topLevel)Badge("Beta 0.9.0")
                 }
             }
-            if(vm.flash.isNotBlank()) {
-                Row(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=4.dp).clip(Small).background(Ink)
-                    .clickable { vm.flash="" }.padding(horizontal=12.dp,vertical=9.dp)
-                    .semantics { liveRegion=LiveRegionMode.Polite },verticalAlignment=Alignment.CenterVertically){
-                    CopyText(vm.flash,Modifier.weight(1f),White,14)
-                    Icon(Icons.Default.Close,"关闭提示",Modifier.size(20.dp),tint=White)
-                }
-            }
             if(vm.busy.isNotEmpty() || vm.writing) {
                 Row(Modifier.fillMaxWidth().padding(horizontal=20.dp,vertical=6.dp),verticalAlignment=Alignment.CenterVertically){
                     CircularProgressIndicator(Modifier.size(19.dp),strokeWidth=2.dp)
@@ -269,6 +261,16 @@ fun stepLabel(d:Draft)=when(d.step) {
                 }
                 if(vm.busy.isNotEmpty()||vm.writing)Box(Modifier.matchParentSize().background(Back.copy(alpha=.54f))
                     .clickable(interactionSource=remember { androidx.compose.foundation.interaction.MutableInteractionSource() },indication=null){})
+                if(vm.flash.isNotBlank()) {
+                    Row(Modifier.align(Alignment.TopCenter).fillMaxWidth().padding(horizontal=16.dp,vertical=4.dp)
+                        .clip(Small).background(Ink.copy(alpha=.92f))
+                        .clickable { vm.flash="" }.padding(horizontal=12.dp,vertical=9.dp)
+                        .testTag("flashBanner").semantics { liveRegion=LiveRegionMode.Polite },
+                        verticalAlignment=Alignment.CenterVertically){
+                        CopyText(vm.flash,Modifier.weight(1f),White,14)
+                        Icon(Icons.Default.Close,"关闭提示",Modifier.size(20.dp),tint=White)
+                    }
+                }
             }
             if(topLevel) {
                 HorizontalDivider(color=Border)

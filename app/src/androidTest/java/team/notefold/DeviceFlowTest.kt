@@ -408,8 +408,28 @@ class DeviceFlowTest {
         rule.onNodeWithContentDescription("返回").performClick()
         press("数据与隐私");waitFor("通知、答复、活动和草稿",true)
     }
+    @Test fun settingsBannerOverlaysContentWithoutMovingIt() {
+        press("设置",false);press("活动提醒")
+        val toggle=rule.onNodeWithTag("remindersEnabled")
+        val before=toggle.fetchSemanticsNode().boundsInRoot
+        toggle.performClick()
+        waitFor("应用提醒已关闭")
+        val after=toggle.fetchSemanticsNode().boundsInRoot
+        val banner=rule.onNodeWithTag("flashBanner").fetchSemanticsNode().boundsInRoot
+        assertEquals(before,after)
+        assertTrue(banner.top<after.bottom && banner.bottom>after.top)
+        closeBanner()
+        rule.onNodeWithTag("flashBanner").assertDoesNotExist()
+        toggle.assertIsOff().performClick()
+        waitFor("应用提醒已开启")
+    }
     @Test fun updateCheckOnlyOffersDownloadForNewerRelease() {
         press("设置",false);press("关于活动筏")
+        val version=rule.activity.packageManager.getPackageInfo(rule.activity.packageName,0).versionName
+        val versionBottom=rule.onNodeWithText("版本 $version").fetchSemanticsNode().boundsInRoot.bottom
+        val checkBounds=rule.onNodeWithText("检查更新").fetchSemanticsNode().boundsInRoot
+        val guideTop=rule.onNodeWithText("使用引导").fetchSemanticsNode().boundsInRoot.top
+        assertTrue(versionBottom<checkBounds.top && checkBounds.bottom<guideTop)
         press("检查更新")
         waitFor("当前已是最新版本。")
         rule.onNodeWithText("下载更新").assertDoesNotExist()

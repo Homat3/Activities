@@ -178,7 +178,6 @@ import team.notefold.reminders.Alarms
                 Hint("版本 $version")
             }
         }
-        SettingsEntry("使用引导"){vm.openSettings(SettingsSection.GUIDE)}
         SettingsEntry("检查更新"){vm.checkForUpdates(version)}
         when(val status=vm.updateStatus) {
             UpdateStatus.Idle -> Unit
@@ -194,6 +193,7 @@ import team.notefold.reminders.Alarms
                 }
             }
         }
+        SettingsEntry("使用引导"){vm.openSettings(SettingsSection.GUIDE)}
         SettingsEntry("数据与隐私"){vm.openSettings(SettingsSection.PRIVACY)}
     }
 }

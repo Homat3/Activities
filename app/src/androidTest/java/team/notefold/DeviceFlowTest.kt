@@ -118,6 +118,34 @@ class DeviceFlowTest {
         waitFor("从一份通知开始")
         rule.onNodeWithText("手动填写").assertExists()
     }
+    @Test fun pageTransitionsSlideForNavigationAndScaleForButtons() {
+        rule.mainClock.autoAdvance=false
+        try {
+            rule.onNodeWithText("月历").performClick()
+            rule.mainClock.advanceTimeBy(48)
+            val slide=rule.onNodeWithTag("pageTransition").getUnclippedBoundsInRoot()
+            rule.mainClock.advanceTimeBy(400)
+            val settled=rule.onNodeWithTag("pageTransition").getUnclippedBoundsInRoot()
+            assertTrue(slide.left.value>settled.left.value+5f)
+            rule.onNodeWithText("活动").performClick()
+            rule.mainClock.advanceTimeBy(48)
+            val reverse=rule.onNodeWithTag("pageTransition").getUnclippedBoundsInRoot()
+            rule.mainClock.advanceTimeBy(400)
+            assertTrue(reverse.left.value<settled.left.value-5f)
+            rule.onNodeWithText("月历").performClick()
+            rule.mainClock.advanceTimeBy(400)
+            rule.onNodeWithText("新建").performClick()
+            rule.mainClock.advanceTimeBy(48)
+            val scaled=rule.onNodeWithTag("pageTransition").getUnclippedBoundsInRoot()
+            rule.mainClock.advanceTimeBy(400)
+            val expanded=rule.onNodeWithTag("pageTransition").getUnclippedBoundsInRoot()
+            assertTrue("scaled=$scaled expanded=$expanded",scaled.left.value>expanded.left.value+5f &&
+                scaled.top.value>expanded.top.value+5f)
+            rule.onNodeWithText("从一份通知开始").assertExists()
+        } finally {
+            rule.mainClock.autoAdvance=true
+        }
+    }
     @Test fun pasteOriginalAndReviewBeforeSaving() {
         shot("home")
         press("录入第一份活动",false)

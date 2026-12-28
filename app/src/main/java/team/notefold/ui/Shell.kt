@@ -5,6 +5,9 @@ import android.provider.Settings
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.*
@@ -18,6 +21,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.*
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.*
 import androidx.compose.ui.res.painterResource
@@ -181,6 +185,17 @@ fun stepLabel(d:Draft)=when(d.step) {
         val topLevel=vm.page!=Page.EDITOR && vm.page!=Page.DETAIL
         val nav=listOf(Triple(Page.LIST,"活动",Icons.Default.Home),Triple(Page.MONTH,"月历",Icons.Default.DateRange),
             Triple(Page.DRAFTS,"草稿",Icons.Default.Edit),Triple(Page.SETTINGS,"设置",Icons.Default.Settings))
+        var previousPage by remember { mutableStateOf(vm.page) }
+        var navMove by remember { mutableStateOf<Pair<Page,Page>?>(null) }
+        val page=vm.page
+        val transition=remember(page) {
+            val direction=if(navMove==(previousPage to page)) {
+                if(nav.indexOfFirst { it.first==page }>nav.indexOfFirst { it.first==previousPage }) 1 else -1
+            } else 0
+            direction to Animatable(if(page==previousPage)1f else 0f)
+        }
+        SideEffect { previousPage=page;navMove=null }
+        LaunchedEffect(page) { transition.second.animateTo(1f,tween(260,easing=FastOutSlowInEasing)) }
         BackHandler(enabled=vm.page!=Page.LIST || vm.busy.isNotEmpty() || vm.writing){ vm.back() }
         LaunchedEffect(vm.flash) {
             if(vm.flash.isNotBlank()){delay(6500);vm.flash=""}
@@ -224,15 +239,25 @@ fun stepLabel(d:Draft)=when(d.step) {
                 }
             }
             Box(Modifier.weight(1f)) {
-                key(vm.page) {
-                    when(vm.page) {
-                        Page.LIST->ActivityList(vm,events)
-                        Page.MONTH->MonthPage(vm,events)
-                        Page.DRAFTS->DraftPage(vm,drafts)
-                        Page.DETAIL->if(current!=null)DetailPage(vm,current,history.filter { it.activityId==id })
-                            else ScrollPage("loading"){Info("正在读取活动。如已删除，请返回活动列表。")}
-                        Page.EDITOR->if(editor!=null)Editor(vm,editor,events)
-                        Page.SETTINGS->SettingsPage(vm)
+                key(page) {
+                    Box(Modifier.fillMaxSize().graphicsLayer {
+                        val progress=transition.second.value
+                        alpha=progress
+                        if(transition.first!=0)translationX=size.width*transition.first*(1f-progress)
+                        else {
+                            scaleX=.94f+.06f*progress
+                            scaleY=scaleX
+                        }
+                    }.testTag("pageTransition")) {
+                        when(page) {
+                            Page.LIST->ActivityList(vm,events)
+                            Page.MONTH->MonthPage(vm,events)
+                            Page.DRAFTS->DraftPage(vm,drafts)
+                            Page.DETAIL->if(current!=null)DetailPage(vm,current,history.filter { it.activityId==id })
+                                else ScrollPage("loading"){Info("正在读取活动。如已删除，请返回活动列表。")}
+                            Page.EDITOR->if(editor!=null)Editor(vm,editor,events)
+                            Page.SETTINGS->SettingsPage(vm)
+                        }
                     }
                 }
                 if(vm.busy.isNotEmpty()||vm.writing)Box(Modifier.matchParentSize().background(Back.copy(alpha=.54f))
@@ -243,7 +268,11 @@ fun stepLabel(d:Draft)=when(d.step) {
                 Row(Modifier.background(White).fillMaxWidth().padding(horizontal=9.dp,vertical=5.dp)){
                     nav.forEach { (p,t,i)->
                         val chosen=p==vm.page
-                        Column(Modifier.weight(1f).clip(Small).semantics { selected=chosen }.clickable {vm.go(p)}
+                        Column(Modifier.weight(1f).clip(Small).semantics { selected=chosen }.clickable {
+                            val from=vm.page
+                            vm.go(p)
+                            if(from!=p && vm.page==p)navMove=from to p
+                        }
                             .padding(vertical=4.dp),horizontalAlignment=Alignment.CenterHorizontally) {
                             Box(Modifier.clip(CircleShape).background(if(chosen)Soft else White)
                                 .padding(horizontal=16.dp,vertical=4.dp)){

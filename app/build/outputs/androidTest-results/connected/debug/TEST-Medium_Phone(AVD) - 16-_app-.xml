@@ -1,12 +1,9 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="team.notefold.DeviceFlowTest" tests="4" failures="0" errors="0" skipped="0" time="33.612" timestamp="2026-12-28T02:01:07" hostname="localhost">
+<testsuite name="team.notefold.DeviceFlowTest" tests="1" failures="0" errors="0" skipped="0" time="5.85" timestamp="2026-12-28T03:23:24" hostname="localhost">
   <properties>
     <property name="device" value="Medium_Phone(AVD) - 16" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="remoteConfirmationTimeoutAndRetry" classname="team.notefold.DeviceFlowTest" time="14.758" />
-  <testcase name="cloudConfirmationPreferenceCanBeCancelledPersistedAndRestored" classname="team.notefold.DeviceFlowTest" time="9.147" />
-  <testcase name="reconcileFieldsMissingFromTheRemoteCandidate" classname="team.notefold.DeviceFlowTest" time="8.017" />
-  <testcase name="cloudConfirmationPreferenceIsScopedToCurrentEndpoint" classname="team.notefold.StorageTest" time="0.112" />
+  <testcase name="pageTransitionsSlideForNavigationAndScaleForButtons" classname="team.notefold.DeviceFlowTest" time="4.976" />
 </testsuite>

@@ -10,12 +10,12 @@
                     <map id="android.settings.APP_NOTIFICATION_SETTINGS (used to start an activity)">
                         <location id="0"
                             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/team/notefold/ui/Shell.kt"
-                            line="164"
+                            line="168"
                             column="53"
-                            startOffset="8956"
-                            endLine="164"
+                            startOffset="9160"
+                            endLine="168"
                             endColumn="102"
-                            endOffset="9005"/>
+                            endOffset="9209"/>
                     </map>
             </map>
     </map>

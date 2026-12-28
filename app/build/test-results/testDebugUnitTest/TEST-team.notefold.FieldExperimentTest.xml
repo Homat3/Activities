@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="team.notefold.FieldExperimentTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-28T01:59:51" hostname="INFINOMAT" time="0.284">
+<testsuite name="team.notefold.FieldExperimentTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-28T03:17:39" hostname="INFINOMAT" time="0.309">
   <properties/>
-  <testcase name="aReaderCanAdoptIndividualOmissions" classname="team.notefold.FieldExperimentTest" time="0.158"/>
-  <testcase name="compareCandidatePolicies" classname="team.notefold.FieldExperimentTest" time="0.126"/>
+  <testcase name="aReaderCanAdoptIndividualOmissions" classname="team.notefold.FieldExperimentTest" time="0.205"/>
+  <testcase name="compareCandidatePolicies" classname="team.notefold.FieldExperimentTest" time="0.104"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

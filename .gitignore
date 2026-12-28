@@ -1,27 +1,30 @@
-# Compiled class file
+# Gradle and Kotlin caches
+.gradle/
+.kotlin/
+
+# Android and Gradle build outputs
+build/
+.cxx/
+.externalNativeBuild/
+captures/
 *.class
+*.hprof
 
-# Log file
+# Local Android SDK and signing configuration
+local.properties
+*.jks
+*.keystore
+*.p12
+signing.properties
+keystore.properties
+
+# IDE and operating system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs and JVM crash reports
 *.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
-
-# Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
-.kotlin/

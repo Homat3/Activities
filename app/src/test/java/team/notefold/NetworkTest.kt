@@ -118,6 +118,49 @@ class NetworkTest {
         assertTrue(call.isCancelled)
         assertEquals(1,server.requestCount)
     }
+    private fun releases():ReleaseUpdates {
+        val http=OkHttpClient.Builder().addInterceptor { chain->
+            val request=chain.request()
+            check(request.url.isHttps && request.url.host=="api.github.com")
+            chain.proceed(request.newBuilder().url(server.url(request.url.encodedPath+"?"+request.url.encodedQuery)).build())
+        }.build()
+        return ReleaseUpdates(http)
+    }
+    @Test fun updateCheckComparesPrereleasesAndSelectsSignedApk()=runBlocking {
+        server.enqueue(MockResponse().setBody("""[
+            {"tag_name":"v0.9.0-beta.2","draft":false,"assets":[]},
+            {"tag_name":"v0.9.0","draft":false,"assets":[
+                {"name":"app-unsigned.apk","browser_download_url":"https://github.com/Homat3/Activities/releases/download/v0.9.0/app-unsigned.apk"},
+                {"name":"app-signed.apk","browser_download_url":"https://github.com/Homat3/Activities/releases/download/v0.9.0/app-signed.apk"}]},
+            {"tag_name":"v2.0.0","draft":true,"assets":[]}]"""))
+        val update=releases().check("0.9.0-beta.10")!!
+        assertEquals("v0.9.0",update.version)
+        assertTrue(update.apkAvailable)
+        assertEquals("https://github.com/Homat3/Activities/releases/download/v0.9.0/app-signed.apk",update.url)
+        val request=server.takeRequest()
+        assertEquals("GET",request.method)
+        assertNull(request.getHeader("Authorization"))
+    }
+    @Test fun updateCheckDoesNotOfferSameOrOlderRelease()=runBlocking {
+        server.enqueue(MockResponse().setBody("""[{"tag_name":"v0.9.0-beta.10","draft":false,"assets":[]},{"tag_name":"v0.9.0-beta.2","draft":false,"assets":[]},{"tag_name":"v0.8.9","draft":false,"assets":[]}]"""))
+        assertNull(releases().check("0.9.0-beta.10"))
+    }
+    @Test fun updateCheckRejectsUnsafeDownloadsAndSurfacesFailure()=runBlocking {
+        server.enqueue(MockResponse().setBody("""[{"tag_name":"v1.0.0","draft":false,"assets":[{"name":"update.apk","browser_download_url":"https://other.invalid/app.apk"}]}]"""))
+        val update=releases().check("0.9.0")!!
+        assertFalse(update.apkAvailable)
+        assertEquals("https://github.com/Homat3/Activities/releases/tag/v1.0.0",update.url)
+        server.enqueue(MockResponse().setResponseCode(404))
+        val error=runCatching { releases().check("0.9.0") }.exceptionOrNull() as Issue
+        assertTrue(error.userMessage.contains("404"))
+    }
+    @Test fun updateCheckReadsAdditionalReleasePages()=runBlocking {
+        val first=(1..30).joinToString(","){"""{"tag_name":"v0.1.$it","draft":false,"assets":[]}"""}
+        server.enqueue(MockResponse().setBody("[$first]"))
+        server.enqueue(MockResponse().setBody("""[{"tag_name":"v1.0.0","draft":false,"assets":[]}]"""))
+        assertEquals("v1.0.0",releases().check("0.9.0")!!.version)
+        assertEquals(2,server.requestCount)
+    }
     @Test fun cacheControlsAndExpiry()=runBlocking {
         repeat(4){server.enqueue(answer(success))}
         var now=100L

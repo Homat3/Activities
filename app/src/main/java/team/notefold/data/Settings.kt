@@ -22,6 +22,10 @@ class Settings(ctx:Context,namespace:String="private_settings") {
         .getOrNull() ?: ClientConfig()
     fun hasToken()=prefs.contains("secret")
     fun cloudGuideDone()=prefs.getBoolean("cloud_guide_done",false)
+    fun remindersEnabled()=prefs.getBoolean("reminders_enabled",true)
+    @Synchronized fun setRemindersEnabled(enabled:Boolean) {
+        requireValid(prefs.edit().putBoolean("reminders_enabled",enabled).commit(),"提醒设置保存失败，请检查设备空间")
+    }
     fun skipCloudConfirmation()=prefs.getString("cloud_confirmation_address",null)==NetworkRules.url(read().endpoint).toString()
     @Synchronized fun setSkipCloudConfirmation(skip:Boolean) {
         val editor=prefs.edit()

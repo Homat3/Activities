@@ -26,11 +26,13 @@ object Alarms {
         manager.createNotificationChannel(NotificationChannel(CHANNEL,ctx.getString(R.string.reminders),
             NotificationManager.IMPORTANCE_DEFAULT).apply { description="按活动最新时间提醒，修改或撤销后重新计算" })
     }
-    fun enabled(ctx:Context):Boolean {
+    fun appEnabled(ctx:Context)=(ctx.applicationContext as NoteApp).settings.remindersEnabled()
+    fun systemEnabled(ctx:Context):Boolean {
         if(Build.VERSION.SDK_INT>=33 && ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)!=PackageManager.PERMISSION_GRANTED)return false
         val service=ctx.getSystemService(NotificationManager::class.java)
         return service.areNotificationsEnabled() && service.getNotificationChannel(CHANNEL)?.importance!=NotificationManager.IMPORTANCE_NONE
     }
+    fun enabled(ctx:Context)=appEnabled(ctx) && systemEnabled(ctx)
     fun trigger(f:Fields,zone:ZoneId=ZoneId.systemDefault()):Long? {
         if(f.status!=Status.SCHEDULED || f.reminderMinutes<0 || f.timeStart.isBlank())return null
         return runCatching {
@@ -58,7 +60,10 @@ object Alarms {
     suspend fun reschedule(app:NoteApp) {
         app.db.activities().all().forEach { row->
             val event=app.store.get(row.id)
-            if(event!=null)schedule(app,event)
+            if(event!=null) {
+                if(!app.settings.remindersEnabled())cancel(app,event.id)
+                else schedule(app,event)
+            }
         }
     }
     fun post(ctx:Context,event:Activity) {

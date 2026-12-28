@@ -34,6 +34,14 @@ class IsolatedApp:NoteApp() {
     var fakeDelay=0L
     var rejectFirst=false
     var forcedPatch:ModelReply?=null
+    var updateResult:ReleaseUpdate?=null
+    var updateError:String?=null
+    override val updates:UpdateChecker=object:UpdateChecker {
+        override suspend fun check(currentVersion:String):ReleaseUpdate? {
+            updateError?.let { throw Issue(it) }
+            return updateResult
+        }
+    }
     override val ai by lazy {
         AIRepository({ _,date -> object:AIClient {
             override suspend fun processSourceText(sourceText:String,conversation:List<AIMessage>):ModelReply{

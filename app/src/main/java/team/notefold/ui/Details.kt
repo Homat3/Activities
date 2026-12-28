@@ -48,7 +48,8 @@ import team.notefold.reminders.Alarms
                 Hint(when {
                     due==null->"活动未确定，提醒暂停。"
                     due<=System.currentTimeMillis()->"本次提醒时刻已过。"
-                    !Alarms.enabled(ctx)->"系统通知未开启，请在设置中授权。"
+                    !Alarms.appEnabled(ctx)->"应用提醒已关闭，请在设置中开启。"
+                    !Alarms.systemEnabled(ctx)->"系统通知未开启，请在设置中授权。"
                     else->"预计在 ${stamp(due)} 提醒，系统省电策略可能延后送达。"
                 })
             }

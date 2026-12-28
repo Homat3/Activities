@@ -11,6 +11,7 @@ open class NoteApp:Application() {
     val store by lazy { RoomStore(db) }
     open val settings by lazy { Settings(this) }
     open val ai by lazy { AIRepository({ c,day->RemoteAIClient(c,{settings.token(c.endpoint)},day) }) }
+    open val updates:UpdateChecker by lazy { ReleaseUpdates() }
     val worker=CoroutineScope(SupervisorJob()+Dispatchers.IO+CoroutineExceptionHandler { _,_-> Unit })
     override fun onCreate() {
         super.onCreate()

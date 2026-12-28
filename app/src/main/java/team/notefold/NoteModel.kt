@@ -16,6 +16,14 @@ import team.notefold.domain.*
 import team.notefold.reminders.Alarms
 
 enum class Page { LIST, MONTH, DRAFTS, SETTINGS, DETAIL, EDITOR }
+enum class SettingsSection { HOME, REMINDERS, MODE, CLOUD, ABOUT, GUIDE, PRIVACY }
+sealed interface UpdateStatus {
+    data object Idle:UpdateStatus
+    data object Checking:UpdateStatus
+    data object Current:UpdateStatus
+    data class Available(val release:ReleaseUpdate):UpdateStatus
+    data class Failed(val message:String):UpdateStatus
+}
 
 class NoteModel(application:android.app.Application):AndroidViewModel(application) {
     private val app=application as NoteApp
@@ -37,6 +45,8 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
 
     var page by mutableStateOf(Page.LIST)
         private set
+    var settingsSection by mutableStateOf(SettingsSection.HOME)
+        private set
     var active by mutableStateOf<Draft?>(null)
         private set
     var picture by mutableStateOf<Bitmap?>(null)
@@ -53,6 +63,10 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
     var cloudGuideDone by mutableStateOf(app.settings.cloudGuideDone())
         private set
     var skipCloudConfirmation by mutableStateOf(app.settings.skipCloudConfirmation())
+        private set
+    var remindersEnabled by mutableStateOf(app.settings.remindersEnabled())
+        private set
+    var updateStatus by mutableStateOf<UpdateStatus>(UpdateStatus.Idle)
         private set
     var cloudOffer by mutableStateOf(false)
         private set
@@ -120,7 +134,11 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
             clearEditor()
         }
         if(page==Page.EDITOR && to!=Page.EDITOR)clearEditor()
+        if(to!=Page.SETTINGS || page!=Page.SETTINGS)settingsSection=SettingsSection.HOME
         page=to
+    }
+    fun openSettings(section:SettingsSection) {
+        if(!writing && busy.isEmpty())settingsSection=section
     }
     fun detail(id:String,from:Page=page) {
         if(writing || busy.isNotEmpty())return
@@ -132,7 +150,12 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
         if(writing)return
         if(busy.isNotEmpty()){cancel();return}
         when(page) {
-            Page.SETTINGS -> if(cloudFromDraft) returnToDraft() else go(Page.LIST)
+            Page.SETTINGS -> when {
+                settingsSection==SettingsSection.GUIDE || settingsSection==SettingsSection.PRIVACY -> openSettings(SettingsSection.ABOUT)
+                cloudFromDraft -> returnToDraft()
+                settingsSection!=SettingsSection.HOME -> openSettings(SettingsSection.HOME)
+                else -> go(Page.LIST)
+            }
             Page.EDITOR-> {
                 val d=active
                 if(d?.step==Step.ReviewRequired && d.guided){ inputAgain();return }
@@ -291,6 +314,7 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
         write {
             persist(d)
             cloudFromDraft=true
+            settingsSection=SettingsSection.CLOUD
             page=Page.SETTINGS
         }
     }
@@ -376,7 +400,8 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
                 a.fields.reminderMinutes<0->""
                 at==null->"。待定或取消时暂停提醒"
                 at<=System.currentTimeMillis()->"。提醒时刻已过"
-                !Alarms.enabled(app)->"。通知权限未开启"
+                !app.settings.remindersEnabled()->"。应用提醒已关闭"
+                !Alarms.systemEnabled(app)->"。通知权限未开启"
                 else->"。已安排提醒"
             }
         }.getOrDefault("。请在系统设置中核对提醒权限")
@@ -425,10 +450,29 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
             page=Page.EDITOR
         }
     }
-    fun restoreCloudConfirmation()=write {
-        withContext(Dispatchers.IO){app.settings.setSkipCloudConfirmation(false)}
-        skipCloudConfirmation=false
-        flash="已恢复每次发送前确认"
+    fun setCloudConfirmation(enabled:Boolean)=write {
+        withContext(Dispatchers.IO){app.settings.setSkipCloudConfirmation(!enabled)}
+        skipCloudConfirmation=!enabled
+        flash=if(enabled)"已恢复每次发送前确认" else "已关闭当前接口的逐次发送确认"
+    }
+    fun updateRemindersEnabled(enabled:Boolean)=write {
+        withContext(Dispatchers.IO){app.settings.setRemindersEnabled(enabled)}
+        remindersEnabled=enabled
+        withContext(Dispatchers.IO){Alarms.reschedule(app)}
+        permissionEpoch++
+        flash=if(enabled)"应用提醒已开启" else "应用提醒已关闭"
+    }
+    fun checkForUpdates(currentVersion:String) {
+        if(updateStatus==UpdateStatus.Checking)return
+        updateStatus=UpdateStatus.Checking
+        viewModelScope.launch {
+            try {
+                val release=app.updates.check(currentVersion)
+                updateStatus=if(release==null)UpdateStatus.Current else UpdateStatus.Available(release)
+            } catch(e:CancellationException) {throw e}
+            catch(e:Issue) {updateStatus=UpdateStatus.Failed(e.userMessage)}
+            catch(e:Exception) {updateStatus=UpdateStatus.Failed("检查更新失败，请稍后重试")}
+        }
     }
     fun refreshReminders(){
         permissionEpoch++

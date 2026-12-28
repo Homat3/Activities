@@ -157,7 +157,8 @@ fun stepLabel(d:Draft)=when(d.step) {
         vm.flash=if(it)"已开启系统通知" else "通知未开启，活动仍可保存在本机"
     }
     val enabled=remember(vm.permissionEpoch){Alarms.enabled(context)}
-    if(enabled)Hint("已允许系统通知。系统省电设置可能使提醒延后。",color=Good)
+    if(!vm.remindersEnabled)Hint("应用提醒已关闭，可在设置中开启。",color=Warm)
+    else if(enabled)Hint("已允许系统通知。系统省电设置可能使提醒延后。",color=Good)
     else {
         Hint("提醒需要系统通知权限。未授权仍可保存活动。",color=Warm)
         Strip {
@@ -182,7 +183,8 @@ fun stepLabel(d:Draft)=when(d.step) {
         val history by vm.history.collectAsStateWithLifecycle()
         val current=events.firstOrNull { it.id==id }
         val editor=vm.active
-        val topLevel=vm.page!=Page.EDITOR && vm.page!=Page.DETAIL
+        val topLevel=vm.page!=Page.EDITOR && vm.page!=Page.DETAIL &&
+            (vm.page!=Page.SETTINGS || vm.settingsSection==SettingsSection.HOME)
         val nav=listOf(Triple(Page.LIST,"活动",Icons.Default.Home),Triple(Page.MONTH,"月历",Icons.Default.DateRange),
             Triple(Page.DRAFTS,"草稿",Icons.Default.Edit),Triple(Page.SETTINGS,"设置",Icons.Default.Settings))
         var previousPage by remember { mutableStateOf(vm.page) }
@@ -207,7 +209,12 @@ fun stepLabel(d:Draft)=when(d.step) {
                 else IconButton(onClick=vm::back){Icon(Icons.AutoMirrored.Filled.ArrowBack,"返回",tint=Ink)}
                 val heading=when(vm.page){
                     Page.LIST->"活动笺";Page.MONTH->"活动月历";Page.DRAFTS->"草稿箱"
-                    Page.SETTINGS->"设置";Page.DETAIL->"活动详情"
+                    Page.SETTINGS->when(vm.settingsSection) {
+                        SettingsSection.HOME->"设置";SettingsSection.REMINDERS->"活动提醒"
+                        SettingsSection.MODE->"通知整理方式";SettingsSection.CLOUD->"云端AI配置"
+                        SettingsSection.ABOUT->"关于活动筏";SettingsSection.GUIDE->"使用引导"
+                        SettingsSection.PRIVACY->"数据与隐私"
+                    };Page.DETAIL->"活动详情"
                     Page.EDITOR->when(editor?.step) {
                         Step.ReviewRequired->if(editor.updating)"核对变更" else "核对活动"
                         Step.AwaitingUserInput ->"补充信息"
@@ -220,7 +227,7 @@ fun stepLabel(d:Draft)=when(d.step) {
                     Page.DRAFTS -> Badge("${drafts.size} 份")
                     Page.EDITOR -> TextLink("存草稿"){vm.keepDraft()}
                     Page.DETAIL -> if(current!=null) TextLink("编辑"){vm.patch(current,true)}
-                    Page.SETTINGS -> Badge("Beta 0.9.0")
+                    Page.SETTINGS -> if(topLevel)Badge("Beta 0.9.0")
                 }
             }
             if(vm.flash.isNotBlank()) {

@@ -71,6 +71,7 @@ class DeviceFlowTest {
     @Before fun setup() {
         app.db.clearAllTables()
         app.ai.clear();app.forcedPatch=null;app.fakeDelay=0;app.rejectFirst=false;app.calls.set(0)
+        app.updateResult=null;app.updateError=null
         app.settings.save(ClientConfig(),"",true)
         rule.runOnIdle { vm.go(Page.LIST);vm.query="";vm.scope=Scope.ALL }
         waitFor("录入第一份活动")
@@ -325,7 +326,8 @@ class DeviceFlowTest {
         waitFor("核对活动")
         assertEquals(2,app.calls.get())
         rule.runOnIdle { vm.go(Page.SETTINGS) }
-        press("恢复每次发送前确认")
+        press("通知整理方式")
+        rule.onNodeWithTag("cloudConfirmation").performClick()
         waitFor("已恢复每次发送前确认")
         assertFalse(app.settings.skipCloudConfirmation())
         rule.runOnIdle { vm.go(Page.LIST) }
@@ -342,12 +344,15 @@ class DeviceFlowTest {
         waitFor("核对活动")
     }
     @Test fun settingsPreventScreenshotsAndBlockMissingKey(){
-        press("设置",false);press("云端 AI")
+        press("设置",false);press("通知整理方式");press("云端 AI");waitFor("云端处理还需填写密钥",true);closeBanner()
+        rule.onNodeWithContentDescription("返回").performClick()
+        press("云端AI配置")
         rule.onNodeWithTag("apiToken").assertExists()
         val secure=android.view.WindowManager.LayoutParams.FLAG_SECURE
         rule.runOnIdle {assertTrue(rule.activity.window.attributes.flags and secure!=0)}
         press("保存设置");waitFor("云端处理还需填写密钥",true);closeBanner()
         assertFalse(app.settings.cloudGuideDone())
+        rule.onNodeWithContentDescription("返回").performClick()
         press("活动",false);waitFor("录入第一份活动")
         rule.runOnIdle {assertEquals(0,rule.activity.window.attributes.flags and secure)}
         enterExample();press("生成活动草稿");waitFor("尚未设置密钥",true)
@@ -362,7 +367,6 @@ class DeviceFlowTest {
         press("本机解析不准确？配置云端 AI");press("配置云端 AI",false)
         waitFor("API 地址")
         assertFalse(app.settings.cloudGuideDone())
-        press("云端 AI",false)
         field("endpoint","https://fixture.invalid")
         field("apiToken","fixture-token")
         press("保存设置")
@@ -374,6 +378,49 @@ class DeviceFlowTest {
         waitFor("确认本次发送")
         assertEquals(0,app.calls.get())
         press("暂不发送",false)
+    }
+    @Test fun settingsSectionsAndReminderPreference() {
+        press("设置",false)
+        waitFor("活动提醒");waitFor("通知整理方式");waitFor("云端AI配置");waitFor("关于活动筏")
+        rule.onNodeWithText("使用提示").assertDoesNotExist()
+        val secure=android.view.WindowManager.LayoutParams.FLAG_SECURE
+        rule.runOnIdle {assertEquals(0,rule.activity.window.attributes.flags and secure)}
+        press("活动提醒")
+        rule.onNodeWithTag("remindersEnabled").assertIsOn().performClick()
+        waitFor("应用提醒已关闭")
+        assertFalse(app.settings.remindersEnabled())
+        assertFalse(team.notefold.reminders.Alarms.enabled(app))
+        rule.onNodeWithText("系统通知设置").assertDoesNotExist()
+        rule.activityRule.scenario.recreate()
+        rule.runOnIdle { vm.go(Page.SETTINGS);vm.openSettings(SettingsSection.REMINDERS) }
+        rule.onNodeWithTag("remindersEnabled").assertIsOff().performClick()
+        waitFor("应用提醒已开启")
+        assertTrue(app.settings.remindersEnabled())
+        rule.onNodeWithContentDescription("返回").performClick()
+        press("云端AI配置")
+        waitFor("API 地址")
+        rule.runOnIdle {assertTrue(rule.activity.window.attributes.flags and secure!=0)}
+        rule.onNodeWithContentDescription("返回").performClick()
+        rule.runOnIdle {assertEquals(0,rule.activity.window.attributes.flags and secure)}
+        press("关于活动筏")
+        waitFor("检查更新")
+        press("使用引导");waitFor("在活动页点击",true)
+        rule.onNodeWithContentDescription("返回").performClick()
+        press("数据与隐私");waitFor("通知、答复、活动和草稿",true)
+    }
+    @Test fun updateCheckOnlyOffersDownloadForNewerRelease() {
+        press("设置",false);press("关于活动筏")
+        press("检查更新")
+        waitFor("当前已是最新版本。")
+        rule.onNodeWithText("下载更新").assertDoesNotExist()
+        app.updateResult=ReleaseUpdate("v0.9.1","https://github.com/Homat3/Activities/releases/tag/v0.9.1",false)
+        press("检查更新")
+        waitFor("发现新版本 v0.9.1")
+        rule.onNodeWithText("下载更新").assertExists()
+        app.updateError="检查更新失败，请检查网络后重试"
+        press("检查更新")
+        waitFor("检查更新失败，请检查网络后重试")
+        rule.onNodeWithText("下载更新").assertDoesNotExist()
     }
     @Test fun localParseFailureOffersCloudWithoutCompletingGuides() {
         create()

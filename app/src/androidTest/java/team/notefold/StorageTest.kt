@@ -211,6 +211,26 @@ class StorageTest {
         settings.save(c,"",true)
         assertNull(settings.token(c.endpoint))
     }
+    @Test fun cloudConfirmationPreferenceIsScopedToCurrentEndpoint(){
+        val name="nf-confirmation-test"
+        val prefs=ctx.getSharedPreferences(name,0)
+        assertTrue(prefs.edit().clear().commit())
+        val settings=Settings(ctx,name)
+        val config=ClientConfig()
+        try {
+            assertFalse(settings.skipCloudConfirmation())
+            settings.setSkipCloudConfirmation(true)
+            assertTrue(Settings(ctx,name).skipCloudConfirmation())
+            settings.save(config.copy(model="different-model"),"",false)
+            assertTrue(settings.skipCloudConfirmation())
+            settings.save(config.copy(endpoint="https://api.example.invalid/v1"),"",false)
+            assertFalse(settings.skipCloudConfirmation())
+            settings.save(config,"",false)
+            assertFalse(settings.skipCloudConfirmation())
+        } finally {
+            assertTrue(prefs.edit().clear().commit())
+        }
+    }
     @androidx.test.filters.SdkSuppress(minSdkVersion=29)
     @Test fun legacyEncodingAndBinaryAndOversizedInput()=runBlocking {
         val values=android.content.ContentValues().apply {

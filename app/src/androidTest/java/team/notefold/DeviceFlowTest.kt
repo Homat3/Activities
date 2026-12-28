@@ -73,7 +73,7 @@ class DeviceFlowTest {
         app.ai.clear();app.forcedPatch=null;app.fakeDelay=0;app.rejectFirst=false;app.calls.set(0)
         app.settings.save(ClientConfig(),"",true)
         rule.runOnIdle { vm.go(Page.LIST);vm.query="";vm.scope=Scope.ALL }
-        waitFor("录入第一份通知")
+        waitFor("录入第一份活动")
     }
     @After fun reset() {
         rule.runOnIdle { vm.cancel();vm.go(Page.LIST) }
@@ -93,17 +93,34 @@ class DeviceFlowTest {
         card.performClick()
         waitFor("添加补文")
     }
+    private fun enterExample(ask:Boolean=false){
+        press("录入第一份活动",false)
+        field("notice",if(ask) LocalNotice.example(ask=true) else base)
+    }
     private fun create(){
-        press("试用完整源文",false)
+        enterExample()
         press("生成活动草稿")
         waitFor("核对活动")
         press("查看保存预览");press("确认保存",false)
         openFirstSaved()
         closeBanner()
     }
+    @Test fun emptyActivitiesShowsOnlyFirstNoticeCard() {
+        rule.runOnIdle { vm.query="旧搜索";vm.scope=Scope.MINE }
+        rule.onNodeWithText("录入第一份活动").assertIsDisplayed()
+        rule.onNodeWithTag("activityList").onChildren().assertCountEquals(1)
+        rule.onNodeWithText("使用指引").assertDoesNotExist()
+        rule.onNodeWithText("当前使用本机解析。可在设置中启用云端 AI。").assertDoesNotExist()
+        rule.onNodeWithText("云端模式已选，发送前会展示本次内容。").assertDoesNotExist()
+        rule.onNodeWithText("试一试").assertDoesNotExist()
+        rule.onNodeWithText("也可以自己填").assertDoesNotExist()
+        press("录入第一份活动",false)
+        waitFor("从一份通知开始")
+        rule.onNodeWithText("手动填写").assertExists()
+    }
     @Test fun pasteOriginalAndReviewBeforeSaving() {
         shot("home")
-        press("录入第一份通知",false)
+        press("录入第一份活动",false)
         rule.runOnIdle {
             app.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText("sample",base))
         }
@@ -119,7 +136,7 @@ class DeviceFlowTest {
         assertEquals("艺术馆东厅",runBlocking { app.db.activities().all().single().place })
     }
     @Test fun followUpRecreateAndContinue(){
-        press("体验连续追问",false);press("生成活动草稿")
+        enterExample(ask=true);press("生成活动草稿")
         waitFor("活动在哪里",true);shot("firstQuestion")
         assertFalse(runBlocking {app.store.guideNow().questionDone})
         field("answer","图书馆东厅")
@@ -193,7 +210,7 @@ class DeviceFlowTest {
         press(title,false);waitFor("添加补文")
     }
     @Test fun manualCreateEditAndDelete(){
-        press("手动创建",false);waitFor("核对活动")
+        press("录入第一份活动",false);press("手动填写",false);waitFor("核对活动")
         field("title","月末读书会");field("time","2027-01-15")
         field("place","校园书店");field("people","读书会成员")
         press("与我无关")
@@ -203,7 +220,7 @@ class DeviceFlowTest {
         waitFor("添加补文");closeBanner()
         assertEquals("书店二层",runBlocking { app.db.activities().all().single().place })
         press("删除活动");press("确认删除",false)
-        waitFor("录入第一份通知")
+        waitFor("录入第一份活动")
         assertTrue(runBlocking { app.db.activities().all().isEmpty() })
     }
     @Test fun duplicatePromptsBeforeSaving(){
@@ -218,7 +235,11 @@ class DeviceFlowTest {
     @Test fun draftsSurviveLeavingAndReopening(){
         press("新建",false)
         field("notice","城市音乐讲座")
-        press("存草稿",false);press("草稿",false)
+        press("存草稿",false)
+        rule.waitUntil(5000){vm.drafts.value.isNotEmpty()}
+        rule.onNodeWithTag("activityList").onChildren().assertCountEquals(1)
+        rule.onNodeWithText("草稿待处理",substring=true).assertDoesNotExist()
+        press("草稿",false)
         waitFor("继续处理");press("继续处理",false)
         rule.onNodeWithTag("notice").assertTextContains("城市音乐讲座")
         press("存草稿",false)
@@ -247,7 +268,7 @@ class DeviceFlowTest {
     }
     @Test fun remoteConfirmationTimeoutAndRetry(){
         cloud();app.rejectFirst=true
-        press("试用完整源文",false);press("生成活动草稿")
+        enterExample();press("生成活动草稿")
         waitFor("确认本次发送");assertEquals(0,app.calls.get())
         press("暂不发送",false);assertEquals(0,app.calls.get())
         press("生成活动草稿");press("同意并发送",false)
@@ -256,9 +277,37 @@ class DeviceFlowTest {
         press("重新尝试");press("同意并发送",false);waitFor("核对活动")
         assertEquals(2,app.calls.get())
     }
+    @Test fun cloudConfirmationPreferenceCanBeCancelledPersistedAndRestored(){
+        cloud();app.rejectFirst=true
+        enterExample();press("生成活动草稿")
+        waitFor("确认本次发送")
+        rule.onNodeWithTag("skipCloudConfirmation").performScrollTo().performClick()
+        press("暂不发送",false)
+        assertEquals(0,app.calls.get())
+        assertFalse(app.settings.skipCloudConfirmation())
+        press("生成活动草稿")
+        rule.onNodeWithTag("skipCloudConfirmation").assertIsOff()
+        rule.onNodeWithTag("skipCloudConfirmation").performScrollTo().performClick()
+        press("同意并发送",false)
+        waitFor("请求超时",true)
+        assertTrue(app.settings.skipCloudConfirmation())
+        rule.activityRule.scenario.recreate()
+        waitFor("重新尝试")
+        press("重新尝试")
+        waitFor("核对活动")
+        assertEquals(2,app.calls.get())
+        rule.runOnIdle { vm.go(Page.SETTINGS) }
+        press("恢复每次发送前确认")
+        waitFor("已恢复每次发送前确认")
+        assertFalse(app.settings.skipCloudConfirmation())
+        rule.runOnIdle { vm.go(Page.LIST) }
+        enterExample();press("生成活动草稿")
+        waitFor("确认本次发送")
+        assertEquals(2,app.calls.get())
+    }
     @Test fun cancelStopsProcessing(){
         cloud();app.fakeDelay=6000
-        press("试用完整源文",false);press("生成活动草稿");press("同意并发送",false)
+        enterExample();press("生成活动草稿");press("同意并发送",false)
         waitFor("取消处理");press("取消处理",false);waitFor("已取消请求",true)
         assertTrue(runBlocking {app.db.activities().all().isEmpty()})
         press("改用本机解析")
@@ -271,13 +320,13 @@ class DeviceFlowTest {
         rule.runOnIdle {assertTrue(rule.activity.window.attributes.flags and secure!=0)}
         press("保存设置");waitFor("云端处理还需填写密钥",true);closeBanner()
         assertFalse(app.settings.cloudGuideDone())
-        press("活动",false);waitFor("试用完整源文")
+        press("活动",false);waitFor("录入第一份活动")
         rule.runOnIdle {assertEquals(0,rule.activity.window.attributes.flags and secure)}
-        press("试用完整源文",false);press("生成活动草稿");waitFor("尚未设置密钥",true)
+        enterExample();press("生成活动草稿");waitFor("尚未设置密钥",true)
         assertEquals(0,app.calls.get())
     }
     @Test fun cloudSetupReturnsToOriginalReviewWithoutSending() {
-        press("试用完整源文",false);press("生成活动草稿");waitFor("核对活动")
+        enterExample();press("生成活动草稿");waitFor("核对活动")
         field("place","自行核对的地点")
         press("本机解析不准确？配置云端 AI")
         press("继续本机处理",false)
@@ -311,7 +360,7 @@ class DeviceFlowTest {
         assertFalse(app.settings.cloudGuideDone())
     }
     @Test fun activityHintCanBeDismissedAndStaysDismissed() {
-        press("试用完整源文",false);press("生成活动草稿");waitFor("核对活动")
+        enterExample();press("生成活动草稿");waitFor("核对活动")
         press("查看保存预览");press("确认保存",false)
         rule.waitUntil(12000){runBlocking {app.store.guideNow().pendingActivityId!=null}}
         waitFor("点击这场活动进入详情",true)

@@ -1,7 +1,7 @@
-EXECUTING: D:\Kits\Andriod\Sdk\build-tools\35.0.0\aapt.exe dump badging E:\Documents\PersonalProjects\Programming\Activities\src\app\build\outputs\apk\debug\app-debug.apk
-CURRENT_WORKING_DIRECTORY: E:\Documents\PersonalProjects\Programming\Activities\src
-START_TIME: 2026-12-27 18:11:39.590
-START_TIME-NANOS: 2026-12-27 18:11:39.590746200
+EXECUTING: D:\Kits\Andriod\Sdk\build-tools\35.0.0\aapt.exe dump badging E:\Documents\PersonalProjects\Programming\Activities\app\build\outputs\apk\debug\app-debug.apk
+CURRENT_WORKING_DIRECTORY: E:\Documents\PersonalProjects\Programming\Activities
+START_TIME: 2026-12-28 10:01:06.292
+START_TIME-NANOS: 2026-12-28 10:01:06.292180400
 ENVIRONMENT:
 
 *****************************************
@@ -124,7 +124,7 @@ locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de
 densities: '120' '160' '240' '320' '480' '640' '65534'
 native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
 ===================
-END_TIME: 2026-12-27 18:11:39.662
-END_TIME-NANOS: 2026-12-27 18:11:39.662568600
-DURATION: 71ms
+END_TIME: 2026-12-28 10:01:06.361
+END_TIME-NANOS: 2026-12-28 10:01:06.361825200
+DURATION: 69ms
 EXIT CODE: 0

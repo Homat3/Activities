@@ -55,8 +55,12 @@ import team.notefold.domain.Issue
                 Choice("本机解析",!cloud,Modifier.weight(1f)){cloud=false}
                 Choice("云端 AI",cloud,Modifier.weight(1f)){cloud=true;showCloud=true}
             }
-            Hint(if(cloud)"逐次确认后通过 HTTPS 请求模型。发送通知可能产生平台费用。" else
+            Hint(if(cloud)"通过 HTTPS 请求模型。发送通知可能产生平台费用。" else
                 "使用设备上的日期、时刻、地点和对象规则。格式复杂时，可补充信息或手动核对。")
+            if(vm.skipCloudConfirmation) {
+                Hint("当前接口已关闭逐次发送确认，请发送前检查内容。")
+                TextLink("恢复每次发送前确认"){vm.restoreCloudConfirmation()}
+            } else Hint("云端发送前会显示确认弹窗。")
             TextLink(if(showCloud)"收起接口配置" else "配置 AI 接口"){showCloud=!showCloud}
             if(showCloud){
                 Input("API 地址",endpoint,tag="endpoint",type=KeyboardType.Uri){endpoint=it.take(360)}
@@ -102,7 +106,7 @@ import team.notefold.domain.Issue
             Heading("数据与隐私")
             CopyText("通知、答复、活动和草稿保存在应用私有数据库中，关闭云备份与换机迁移。删除活动时会移除其补文记录和关联草稿。",size=14)
             CopyText("图片用随包中文识别模型在设备上转成文字，图片仅作预览。ML Kit 可能收集运行性能与使用指标。",size=14)
-            CopyText("云端仅在你逐次同意后接收通知文字、问答、模板偏好及本次活动字段。发送前请核对地址并去掉不必要的个人信息。平台按其政策处理提交内容。",size=14)
+            CopyText("云端接收通知文字、问答、模板偏好及本次活动字段。可在发送确认中选择不再逐次提示，并在设置中恢复。发送前请核对地址并去掉不必要的个人信息。平台按其政策处理提交内容。",size=14)
             Hint("本机短期缓存最多保存 8 份结构化结果，有效期 2 分钟。修改设置或保存、删除活动会清空缓存。")
         }
         Panel{

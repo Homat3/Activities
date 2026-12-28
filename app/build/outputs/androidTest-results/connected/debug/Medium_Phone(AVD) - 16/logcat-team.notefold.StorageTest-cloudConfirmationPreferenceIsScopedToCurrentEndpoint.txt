@@ -1,0 +1,5 @@
+12-28 02:01:04.900  4061  4088 I TestRunner: started: cloudConfirmationPreferenceIsScopedToCurrentEndpoint(team.notefold.StorageTest)
+12-28 02:01:04.902  1079  1079 D RecentsView: onTaskRemoved: 10, not handling task stack changes
+12-28 02:01:04.902  1079  1079 D RecentsView: onTaskRemoved: 10, not handling task stack changes
+12-28 02:01:04.957   681   802 I ImeTracker: team.notefold.dev:b366a2fd: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-28 02:01:05.017  4061  4088 I TestRunner: finished: cloudConfirmationPreferenceIsScopedToCurrentEndpoint(team.notefold.StorageTest)

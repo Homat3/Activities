@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="team.notefold.NoticeCasesTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-27T13:57:42" hostname="INFINOMAT" time="0.021">
+<testsuite name="team.notefold.NoticeCasesTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-28T01:59:59" hostname="INFINOMAT" time="0.017">
   <properties/>
-  <testcase name="preserveCaseFoldingWhenFilteringChineseAndLatin" classname="team.notefold.NoticeCasesTest" time="0.007"/>
-  <testcase name="compareAndChooseOneReading" classname="team.notefold.NoticeCasesTest" time="0.003"/>
-  <testcase name="withNoYearAskForOne" classname="team.notefold.NoticeCasesTest" time="0.002"/>
-  <testcase name="aQuotedInstructionDoesNotProveAttendance" classname="team.notefold.NoticeCasesTest" time="0.001"/>
-  <testcase name="dateOnlyKeepsTheLectureDetails" classname="team.notefold.NoticeCasesTest" time="0.001"/>
+  <testcase name="preserveCaseFoldingWhenFilteringChineseAndLatin" classname="team.notefold.NoticeCasesTest" time="0.004"/>
+  <testcase name="compareAndChooseOneReading" classname="team.notefold.NoticeCasesTest" time="0.004"/>
+  <testcase name="withNoYearAskForOne" classname="team.notefold.NoticeCasesTest" time="0.001"/>
+  <testcase name="aQuotedInstructionDoesNotProveAttendance" classname="team.notefold.NoticeCasesTest" time="0.002"/>
+  <testcase name="dateOnlyKeepsTheLectureDetails" classname="team.notefold.NoticeCasesTest" time="0.002"/>
   <testcase name="doNotInferLineCorrespondence" classname="team.notefold.NoticeCasesTest" time="0.0"/>
   <testcase name="changedVenueAfterColon" classname="team.notefold.NoticeCasesTest" time="0.001"/>
   <testcase name="venueCorrectionRestatesOriginalDate" classname="team.notefold.NoticeCasesTest" time="0.001"/>
-  <testcase name="rescheduledTrainingWithExplicitLabels" classname="team.notefold.NoticeCasesTest" time="0.002"/>
-  <testcase name="dateHyphensCannotCreateATimeRange" classname="team.notefold.NoticeCasesTest" time="0.002"/>
+  <testcase name="rescheduledTrainingWithExplicitLabels" classname="team.notefold.NoticeCasesTest" time="0.001"/>
+  <testcase name="dateHyphensCannotCreateATimeRange" classname="team.notefold.NoticeCasesTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

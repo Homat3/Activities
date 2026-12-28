@@ -65,7 +65,8 @@ import team.notefold.domain.*
             d.waiting && d.state.reply.isBlank()->vm.flash="请先回复当前问题"
             d.text.isBlank()->vm.flash="请先输入源文或补文"
             useCloud && !vm.hasKey->vm.flash="尚未设置密钥。可先存草稿，在设置中补充密钥，或直接用本机解析"
-            useCloud->consent=true
+            useCloud && !vm.skipCloudConfirmation->consent=true
+            useCloud->vm.process(true,d.id)
             else->vm.process(false,d.id)
         }
     }
@@ -195,6 +196,7 @@ import team.notefold.domain.*
         }
     }
     if(consent) {
+        var skipNext by remember { mutableStateOf(false) }
         val actual=runCatching { ConversationEngine().prepare(d) }.getOrNull()
         AlertDialog(onDismissRequest={consent=false},containerColor=White,title={Heading("确认本次发送")},
             text={Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(10.dp)) {
@@ -204,9 +206,14 @@ import team.notefold.domain.*
                 Hint("识别原图、历史补文和提醒设置留在手机上。请先移除个人隐私，平台按其政策处理所选材料。")
                 if(actual!=null) SelectionContainer { Hint(Prompts.payload(actual)) }
                 Hint(if(d.updating)vm.config.patchHint else vm.config.sourceHint)
+                RowLine {
+                    Checkbox(skipNext,{skipNext=it},Modifier.testTag("skipCloudConfirmation"))
+                    CopyText("下次不再显示",Modifier.weight(1f))
+                }
+                Hint("勾选并同意后，向当前接口发送时将不再逐次确认。可在设置中恢复。")
             }},
             dismissButton={TextLink("暂不发送"){consent=false}},
-            confirmButton={Solid("同意并发送"){consent=false;vm.process(true,d.id)}})
+            confirmButton={Solid("同意并发送"){consent=false;vm.process(true,d.id,skipNext)}})
     }
     replacing?.let { pair->Confirm("替换当前内容？","导入的新文件将用于本次整理。核对后再保存。","继续导入",{replacing=null}){
         vm.importFile(pair.first,pair.second)

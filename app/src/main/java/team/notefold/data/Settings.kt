@@ -22,6 +22,13 @@ class Settings(ctx:Context,namespace:String="private_settings") {
         .getOrNull() ?: ClientConfig()
     fun hasToken()=prefs.contains("secret")
     fun cloudGuideDone()=prefs.getBoolean("cloud_guide_done",false)
+    fun skipCloudConfirmation()=prefs.getString("cloud_confirmation_address",null)==NetworkRules.url(read().endpoint).toString()
+    @Synchronized fun setSkipCloudConfirmation(skip:Boolean) {
+        val editor=prefs.edit()
+        if(skip)editor.putString("cloud_confirmation_address",NetworkRules.url(read().endpoint).toString())
+        else editor.remove("cloud_confirmation_address")
+        requireValid(editor.commit(),"发送确认设置保存失败，请检查设备空间")
+    }
     private fun key():SecretKey {
         val store=KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
         (store.getKey(alias,null) as? SecretKey)?.let { return it }
@@ -50,6 +57,7 @@ class Settings(ctx:Context,namespace:String="private_settings") {
         val usableToken=c.cloud && !forget &&
             (token.isNotEmpty() || (sameAddress && hasToken() && !this.token(c.endpoint).isNullOrBlank()))
         val editor=prefs.edit().putString("options",gson.toJson(c))
+        if(!sameAddress)editor.remove("cloud_confirmation_address")
         if(forget || !sameAddress)editor.remove("secret")
         if(token.isNotEmpty() && !forget) {
             requireValid(token.length<=512 && token.all { it.code in 33..126 },"密钥包含无效字符或过长")

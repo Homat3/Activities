@@ -226,7 +226,7 @@ fun stepLabel(d:Draft)=when(d.step) {
             Box(Modifier.weight(1f)) {
                 key(vm.page) {
                     when(vm.page) {
-                        Page.LIST->ActivityList(vm,events,drafts)
+                        Page.LIST->ActivityList(vm,events)
                         Page.MONTH->MonthPage(vm,events)
                         Page.DRAFTS->DraftPage(vm,drafts)
                         Page.DETAIL->if(current!=null)DetailPage(vm,current,history.filter { it.activityId==id })
@@ -260,7 +260,7 @@ fun stepLabel(d:Draft)=when(d.step) {
         if(vm.cloudOffer) AlertDialog(
             onDismissRequest=vm::dismissCloudOffer,
             title={Heading("试试云端 AI？")},
-            text={CopyText("本机解析可能不符合预期。可以配置云端 AI，或继续在本机修改和核对。云端发送前仍需你确认。")},
+            text={CopyText("本机解析可能不符合预期。可以配置云端 AI，或继续在本机修改和核对。云端发送遵循你选择的确认设置。")},
             dismissButton={TextLink("继续本机处理",click=vm::dismissCloudOffer)},
             confirmButton={Solid("配置云端 AI",click=vm::openCloudSettings)}
         )

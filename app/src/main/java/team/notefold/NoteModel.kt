@@ -52,6 +52,8 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
         private set
     var cloudGuideDone by mutableStateOf(app.settings.cloudGuideDone())
         private set
+    var skipCloudConfirmation by mutableStateOf(app.settings.skipCloudConfirmation())
+        private set
     var cloudOffer by mutableStateOf(false)
         private set
     var cloudFromDraft by mutableStateOf(false)
@@ -193,7 +195,7 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
     }
     fun manualReview(){
         val d=active ?: return
-        if(d.guided && d.text.isBlank()){flash="请先填入通知，或从活动页选择手动创建";return}
+        if(d.guided && d.text.isBlank()){flash="请先填入通知，或返回录入页选择手动填写";return}
         setDraft(d.copy(state=d.state.copy(step=Step.ReviewRequired,error=""),provider="人工整理",
             candidate=d.base?.fields ?: Fields(),selected=emptyList(),inferred=emptyMap(),alternatives=null))
         flash=""
@@ -253,11 +255,15 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
         if(d?.step==Step.Processing)setDraft(d.failure("已取消请求，草稿已保留，可重试"))
         else flash="已取消操作"
     }
-    fun process(cloud:Boolean,expectedId:String){
+    fun process(cloud:Boolean,expectedId:String,rememberCloudConsent:Boolean=false){
         val d=active?.takeIf { it.id==expectedId } ?:return
         launchTask(if(cloud)"等待云端回复" else "本机正在整理") { ticket->
             requireValid(d.comparison==null,"请先核对两次识别间的差异")
             val pending=engine.prepare(d).copy(provider=if(cloud)config.model else "本机解析")
+            if(cloud && rememberCloudConsent) {
+                withContext(Dispatchers.IO){app.settings.setSkipCloudConfirmation(true)}
+                skipCloudConfirmation=true
+            }
             setDraft(pending)
             persist(pending)
             val next=try {
@@ -408,6 +414,7 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
         app.ai.clear()
         config=value;hasKey=app.settings.hasToken();done()
         cloudGuideDone=app.settings.cloudGuideDone()
+        skipCloudConfirmation=app.settings.skipCloudConfirmation()
         flash=when{
             before && !hasKey && !forget -> "接口已变，旧密钥已移除"
             value.cloud && !hasKey -> "已保存设置。云端处理还需填写密钥"
@@ -417,6 +424,11 @@ class NoteModel(application:android.app.Application):AndroidViewModel(applicatio
             cloudFromDraft=false
             page=Page.EDITOR
         }
+    }
+    fun restoreCloudConfirmation()=write {
+        withContext(Dispatchers.IO){app.settings.setSkipCloudConfirmation(false)}
+        skipCloudConfirmation=false
+        flash="已恢复每次发送前确认"
     }
     fun refreshReminders(){
         permissionEpoch++

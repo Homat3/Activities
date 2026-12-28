@@ -1,0 +1,576 @@
+12-28 02:00:56.869  4061  4088 I TestRunner: started: reconcileFieldsMissingFromTheRemoteCandidate(team.notefold.DeviceFlowTest)
+12-28 02:00:56.882  4061  4088 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@c9ef5a3]
+12-28 02:00:56.887  4061  4088 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-28 02:00:56.892  1079  1079 D RecentsView: onTaskRemoved: 8, not handling task stack changes
+12-28 02:00:56.892  1079  1079 D RecentsView: onTaskRemoved: 8, not handling task stack changes
+12-28 02:00:56.896   681  2477 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c7df2e27 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 02:00:56.930   551   568 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 02:00:56.948  1079  1079 W SplitSelectStateCtor: Missing session instanceIds
+12-28 02:00:56.948  1079  1079 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-28 02:00:56.996  4061  4061 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@dc29cd in: PRE_ON_CREATE
+12-28 02:00:56.996  4061  4061 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-28 02:00:57.012  4061  4061 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@dc29cd in: CREATED
+12-28 02:00:57.012  4061  4061 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=team.notefold.MainActivity@dc29cd
+12-28 02:00:57.018  4061  4061 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@dc29cd in: STARTED
+12-28 02:00:57.018  4061  4061 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=team.notefold.MainActivity@dc29cd
+12-28 02:00:57.025  1079  1079 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-28 02:00:57.027  4178  4178 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 02:00:57.035  4061  4061 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@dc29cd in: RESUMED
+12-28 02:00:57.035  4061  4061 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=team.notefold.MainActivity@dc29cd
+12-28 02:00:57.242   681   706 I ActivityTaskManager: Displayed team.notefold.dev/team.notefold.MainActivity for user 0: +344ms
+12-28 02:00:57.245  4178  4178 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@275dd86
+12-28 02:00:57.246  4178  4178 D ViewRootImpl: Skipping stats log for color mode
+12-28 02:00:57.278  1079  1079 D RecentsView: onTaskRemoved: 9, not handling task stack changes
+12-28 02:00:57.278  1079  1079 D RecentsView: onTaskRemoved: 9, not handling task stack changes
+12-28 02:00:57.320   681   802 I ImeTracker: team.notefold.dev:c5cfc62: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:00:57.325  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:00:57.325  4061  4061 I ImeTracker: team.notefold.dev:c5cfc62: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:00:57.333   681  1783 I ImeTracker: system_server:273a3356: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:00:57.336   681   709 I ImeTracker: system_server:273a3356: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:00:57.340  1079  1079 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 02:00:57.350  1079  1079 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-28 02:00:57.351  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:00:57.354  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:00:57.362  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:00:57.378  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:00:57.417  1079  1079 D BaseDepthController: setSurface:
+12-28 02:00:57.417  1079  1079 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 02:00:57.417  1079  1079 D BaseDepthController: 	mBaseSurface: null
+12-28 02:00:57.417  1079  1079 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-28 02:00:57.418  1079  1079 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-28 02:00:57.418  1079  1079 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+12-28 02:00:57.418  1079  1079 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+12-28 02:00:57.418  1079  1079 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+12-28 02:00:57.418  1079  1079 D StatsLog: LAUNCHER_ONSTOP
+12-28 02:00:57.419  1079  1079 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-28 02:00:57.549   944  1107 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@4733693
+12-28 02:00:57.640   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.640   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.640   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.640   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.640   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.640   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.642   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.642   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.642   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.642   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.642   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.642   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.642   944   955 W System  : A resource failed to call release.
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.phenotype failed
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at ebdw.o(:com.google.android.gms@250834038@25.08.34 (260800-739221510):53)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at dovh.f(:com.google.android.gms@250834038@25.08.34 (260800-739221510):11)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at dovh.j(:com.google.android.gms@250834038@25.08.34 (260800-739221510):42)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at dovh.h(:com.google.android.gms@250834038@25.08.34 (260800-739221510):4)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at doxm.c(:com.google.android.gms@250834038@25.08.34 (260800-739221510):25)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.d(:com.google.android.gms@250834038@25.08.34 (260800-739221510):1308)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@250834038@25.08.34 (260800-739221510):126)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at bzof.call(:com.google.android.gms@250834038@25.08.34 (260800-739221510):32)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at atin.c(:com.google.android.gms@250834038@25.08.34 (260800-739221510):50)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at atin.run(:com.google.android.gms@250834038@25.08.34 (260800-739221510):76)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at atoa.run(:com.google.android.gms@250834038@25.08.34 (260800-739221510):8)
+12-28 02:00:57.686  1267  2495 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1119)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.partnersetup#com.google.android.partnersetup failed
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at my.g(PG:111)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at hb.f(PG:9)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at hb.e(PG:28)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at vi.run(PG:52)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at arm.a(PG:3)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at aqr.run(PG:19)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at arn.run(PG:5)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at ei.run(PG:403)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1119)
+12-28 02:00:57.810  3259  4225 E PhenotypeFlagCommitter: 	at mp.run(PG:61)
+12-28 02:00:57.810  3259  4225 I GooglePartnerSetup: Phenotype commit fails
+12-28 02:00:57.810  3259  4225 W JobInfo : Job 'com.google.android.partnersetup/.ClientIdJobService#8192' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 02:00:57.814   681  1783 W JobInfo : Job 'com.google.android.partnersetup/.ClientIdJobService#8192' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-28 02:00:57.843   681   697 I system_server: NativeAlloc concurrent mark compact GC freed 29MB AllocSpace bytes, 31(688KB) LOS objects, 45% free, 29MB/53MB, paused 4.588ms,11.661ms total 361.045ms
+12-28 02:00:57.848   681   698 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 02:00:57.878   681   699 W System  : A resource failed to call release.
+12-28 02:00:57.887   681   699 W System  : A resource failed to call release.
+12-28 02:00:57.888   681   699 W System  : A resource failed to call release.
+12-28 02:00:57.888   681   699 W System  : A resource failed to call release.
+12-28 02:00:57.888   681   699 W System  : A resource failed to call release.
+12-28 02:00:58.014  4061  4061 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 02:00:58.014  4061  4061 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 02:00:58.055  1693  2296 I IPCThreadState: oneway function results for code 2 on binder at 0x7aebb0244b30 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-28 02:00:58.066  2856  2856 I Finsky:background: [2] zhz.onTrimMemory(11): Memory trim requested to level 40
+12-28 02:00:58.265  4061  4061 D InsetsController: show(ime(), fromIme=false)
+12-28 02:00:58.265  4061  4061 I ImeTracker: team.notefold.dev:ad6ce985: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-28 02:00:58.266  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:00:58.276  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:00:58.279  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, false)
+12-28 02:00:58.282  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:00:58.287  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-28 02:00:58.288  1467  1467 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-28 02:00:58.290  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:00:58.293  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1392 onStartInputView(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=10, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-28 02:00:58.295  1467  1467 I StylusEducationPopupDialog: StylusEducationPopupDialog.onEditorTappedWithStylus():71 Schedule to show first time education
+12-28 02:00:58.295  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():161 systemKeyboardHeightRatio:1.000000.
+12-28 02:00:58.449  4061  4061 I ImeTracker: team.notefold.dev:f7827565: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-28 02:00:58.449  4061  4061 D InsetsController: show(ime(), fromIme=false)
+12-28 02:00:58.449  4061  4061 I ImeTracker: team.notefold.dev:f7827565: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-28 02:00:58.463  1467  1467 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1609 IPC IC_GET_SURROUNDING_TEXT took 167 ms
+12-28 02:00:58.466  1467  1467 I AndroidIME: InputBundleManager.loadActiveInputBundleId():483 loadActiveInputBundleId: en-US, ime_english_united_states
+12-28 02:00:58.467  1467  1467 I AndroidIME: AbstractIme.onActivate():90 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=10, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-28 02:00:58.467  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:00:58.468  1467  1467 I Delight5Facilitator: Delight5Facilitator.initializeForIme():729 initializeForIme() : Locale = [en_US], layout = qwerty
+12-28 02:00:58.470  1467  1467 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1256 inline flag updated to:false
+12-28 02:00:58.471  1467  1467 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1256 inline flag updated to:false
+12-28 02:00:58.474  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:00:58.474  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:00:58.478  1467  1467 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():562 activateKeyboard(): type=prime, status=0, imeDef=kyj{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={enable_number_row=false, device=phone}, className=com.google.android.libraries.inputmethod.ime.experiment.ExperimentImeWrapper, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=kyb{#0x7f0b021c=TypedValue{t=0x3/d=0x0 "writing_helper_enable_by_word_revert=false"}, #0x7f0b0222=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}, #0x7f0b0223=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.edittracker.EditTrackingImeWrapper"}, #0x7f0b0224=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}}, processors=lac@38929bd, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kzl@9acdf1f, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true}
+12-28 02:00:58.478  1467  1467 I KeyboardManager: KeyboardManager.requestKeyboard():248 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme_400_border_bottom4dp_display_size_adaptive_400_gsans_keyboard_mode_screen_size_5_5_light_noshadow_overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8ff-ff495d92-82b625f90d810779661adb8ce93b5ac5_phone_port_silkpopup_stylesheet
+12-28 02:00:58.481  1467  1467 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():212 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@a4a4e3b
+12-28 02:00:58.482  1467  1467 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():589 doActivateKeyboard(): prime
+12-28 02:00:58.489  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.490  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():131
+12-28 02:00:58.492  1467  1467 W Keyboard: Keyboard.getKeyboardViewHelper():597 null helper is returned: keyboardDef=kze{processedConditions={enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, enable_flick_symbols=false, variant=qwerty, device=phone, keyboard_mode=normal, show_secondary_digits=true, enable_preemptive_decode=true, rtl_layout=false}, globalConditions={global_theme_key=theme_400_border_bottom4dp_display_size_adaptive_400_gsans_keyboard_mode_screen_size_5_5_light_noshadow_overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8ff-ff495d92-82b625f90d810779661adb8ce93b5ac5_phone_port_silkpopup_stylesheet, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f17065e, #0x7f1708dc], initialStates=0, keyboardViewDefs=[kzt{direction=null, id=#0x7f0b0166, isScalable=true, layoutId=#0x7f0e0346, type=BODY, touchable=true, defaultShow=true}, kzt{direction=null, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e01db, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, kzt{direction=LOCALE, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e04da, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e05ce, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=17592186044419}, type=WIDGET, helpersCreated=[kkl@ee0ccac, kkl@d1bbd75, kkl@607810a, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.9 fontWeightAdjustment=0}
+12-28 02:00:58.493  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.495  1467  1467 I AndroidIME: InputBundleManager.startInput():361 startInput() with kzp[keyboardType=prime, payload=null]
+12-28 02:00:58.495  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.onActivate():70
+12-28 02:00:58.497  1467  1467 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():182 Unregister key sequence lsr{labelResId=2132020165, callback=cbb@8d9434, lastModifier=2, keyCodes=[56], actions=[0]}
+12-28 02:00:58.497  1467  1467 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():182 Unregister key sequence lsr{labelResId=2132020165, callback=cbb@15820a3, lastModifier=0, keyCodes=[317], actions=[0]}
+12-28 02:00:58.498  1467  1467 I HardKeyTracker: HardKeyTracker.registerKeySequence():138 Register key sequence lsr{labelResId=2132020165, callback=cbb@6057d9a, lastModifier=2, keyCodes=[56], actions=[0]}
+12-28 02:00:58.498  1467  1467 I HardKeyTracker: HardKeyTracker.registerKeySequence():138 Register key sequence lsr{labelResId=2132020165, callback=cbb@5550dc1, lastModifier=0, keyCodes=[317], actions=[0]}
+12-28 02:00:58.499  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():100 cancelShutdown()
+12-28 02:00:58.499  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():112 syncLanguagePacks()
+12-28 02:00:58.499  1467  1467 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1023 onKeyboardActivated() [UD]
+12-28 02:00:58.500  1467  1467 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():322 Accessory input mode started: null
+12-28 02:00:58.500  1467  1467 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():160 keyboard accessory_candidates_consumer is not activated before!
+12-28 02:00:58.503  1467  1467 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():437 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-28 02:00:58.503  1467  1467 I ResizableKeyboardModeController: ResizableKeyboardModeController.getKeyboardBottomOffset():182 currentPrimeKeyboardType:SOFT keyboardBottomOffset:0 navBarHeight:126 isInLandscape:false
+12-28 02:00:58.503  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.503  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.503  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.504  1467  1467 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():801 interface koa is not activate
+12-28 02:00:58.505  1467  4143 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():161 maybeScheduleAutoPackDownloadForFallback()
+12-28 02:00:58.505  1467  4143 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():198 maybeScheduleAutoPackDownload() for language tag en-US
+12-28 02:00:58.507  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:00:58.509  1467  1467 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():469 No private IME option set to start voice input.
+12-28 02:00:58.519  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.520  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.520  1467  1467 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():166
+12-28 02:00:58.521  1467  1467 I WindowMetricsNotification: WindowMetricsNotification.notify():159 mub[bounds=Rect(0, 63 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0, isTrustable=true, displayId=0]; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-28 02:00:58.577  1467  1467 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():312 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{9a92d94 V.E...... ........ 0,0-1080,116}
+12-28 02:00:58.577  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.578  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.581  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.582  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.582  1467  1467 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():312 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{f0ba1cf V.E...... ........ 0,0-1080,641}
+12-28 02:00:58.587  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.587  1467  1467 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():96 Not show new language banner: no change in enabled input method entries
+12-28 02:00:58.588  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.589  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.590  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:58.593  1467  1874 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():521 setKeyboardLayout()
+12-28 02:00:58.636  1467  1467 I StylusEducationPopupDialog: StylusEducationPopupDialog.showFirstTimeEducation():91 First time education not shown for null
+12-28 02:00:58.935  4061  4061 I ImeTracker: team.notefold.dev:ad6ce985: onShown
+12-28 02:00:58.972  4061  4061 I ImeTracker: team.notefold.dev:334adef3: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-28 02:00:58.973  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:00:58.973  4061  4061 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@60d61d2
+12-28 02:00:59.255  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:00:59.257  4061  4061 I ImeTracker: team.notefold.dev:59b7f67: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-28 02:00:59.257  4061  4061 I ImeTracker: team.notefold.dev:59b7f67: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:00:59.262  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-28 02:00:59.262  1467  1467 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-28 02:00:59.262  1467  1467 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{INPUT_VIEW_SESSION=1798423258294, IME_SESSION=1798423258467, TRAINING_CACHE_SESSION=1798423258467, INPUT_SESSION=1798423258288}], ending it now.
+12-28 02:00:59.262  1467  1467 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{INPUT_VIEW_SESSION=1798423258294, IME_SESSION=1798423258467, TRAINING_CACHE_SESSION=1798423258467, INPUT_SESSION=1798423258288}], ending it now.
+12-28 02:00:59.264  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:00:59.267  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1392 onStartInputView(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-28 02:00:59.267  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():161 systemKeyboardHeightRatio:1.000000.
+12-28 02:00:59.325   681   997 I ImeTracker: system_server:c71f83d8: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:00:59.351   681   710 I ImeTracker: system_server:8a78ee56: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-28 02:00:59.363  4061  4061 I ImeTracker: system_server:8a78ee56: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-28 02:00:59.371  1467  1467 I InputContextChangeTracker: InputContextChangeTracker.fixLyingSelectionRangeFromSurroundingText():1665 fixLyingSelectionRangeFromSurroundingText(): [-1, -1]([-1, -1]) -> [0, 0]([0, 0])
+12-28 02:00:59.372  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:00:59.373  1467  1467 I AndroidIME: AbstractIme.onDeactivate():203 LatinIme.onDeactivate()
+12-28 02:00:59.373  1467  1467 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+12-28 02:00:59.373  1467  1467 I AndroidIME: InputBundleManager.loadActiveInputBundleId():483 loadActiveInputBundleId: und-Latn-x-password, password
+12-28 02:00:59.374  1467  1467 I AndroidIME: AbstractIme.onActivate():90 PasswordIme.onActivate() : EditorInfo = EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-28 02:00:59.375  1467  1467 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():562 activateKeyboard(): type=prime, status=0, imeDef=kyj{stringId=password, language=und-Latn-x-password, languageTag=und-Latn-x-password, processedConditions={variant=qwerty, enable_access_points_in_password_number=false, enable_number_row=false, device=phone}, className=com.google.android.libraries.inputmethod.ime.password.PasswordIme, label=2132019061, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=kyb{}, processors=lac@38929bd, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kzl@14c8bb2, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}
+12-28 02:00:59.376  1467  1467 I KeyboardManager: KeyboardManager.requestKeyboard():248 Creating keyboard prime, imeId=password, cacheKey=theme_400_border_bottom4dp_display_size_adaptive_400_gsans_keyboard_mode_screen_size_5_5_light_noshadow_overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8ff-ff495d92-82b625f90d810779661adb8ce93b5ac5_phone_port_silkpopup_stylesheet
+12-28 02:00:59.379  1467  1467 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():212 onKeyboardReady(): type=null(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPasswordKeyboard@4f056ab
+12-28 02:00:59.382  1467  1467 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1023 onKeyboardActivated() [UD]
+12-28 02:00:59.382  1467  1467 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():589 doActivateKeyboard(): prime
+12-28 02:00:59.398  1467  1467 I KeyboardViewHelper: KeyboardViewHelper.getView():178 Get view with height ratio:1.000000
+12-28 02:00:59.414  1467  1467 W HWUI    : Image decoding logging dropped!
+12-28 02:00:59.415  1467  1467 W HWUI    : Image decoding logging dropped!
+12-28 02:00:59.415  1467  1467 W HWUI    : Image decoding logging dropped!
+12-28 02:00:59.416  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.416  1467  1467 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():154 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-28 02:00:59.417  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():131
+12-28 02:00:59.417  1467  1467 W KeyboardDef: KeyboardDef.getKeyboardViewDef():757 KeyboardViewDef is not found: keyboardDef=kze{processedConditions={enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, enable_access_points_in_password_number=false, show_suggestions=true, enable_flick_symbols=false, variant=qwerty, device=phone, keyboard_mode=normal, show_secondary_digits=false, enable_preemptive_decode=true, rtl_layout=false}, globalConditions={global_theme_key=theme_400_border_bottom4dp_display_size_adaptive_400_gsans_keyboard_mode_screen_size_5_5_light_noshadow_overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8ff-ff495d92-82b625f90d810779661adb8ce93b5ac5_phone_port_silkpopup_stylesheet, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPasswordKeyboard, resourceIds=[#0x7f17065e, #0x7f1708dc, #0x7f17071c], initialStates=0, keyboardViewDefs=[kzt{direction=null, id=#0x7f0b0166, isScalable=true, layoutId=#0x7f0e0346, type=BODY, touchable=true, defaultShow=true}, kzt{direction=null, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e01db, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, kzt{direction=LOCALE, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e04d8, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e05ce, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=17592186044419}, type=WIDGET, id=2131427686
+12-28 02:00:59.417  1467  1467 W Keyboard: Keyboard.getKeyboardViewHelper():597 null helper is returned: keyboardDef=kze{processedConditions={enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, enable_access_points_in_password_number=false, show_suggestions=true, enable_flick_symbols=false, variant=qwerty, device=phone, keyboard_mode=normal, show_secondary_digits=false, enable_preemptive_decode=true, rtl_layout=false}, globalConditions={global_theme_key=theme_400_border_bottom4dp_display_size_adaptive_400_gsans_keyboard_mode_screen_size_5_5_light_noshadow_overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8ff-ff495d92-82b625f90d810779661adb8ce93b5ac5_phone_port_silkpopup_stylesheet, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPasswordKeyboard, resourceIds=[#0x7f17065e, #0x7f1708dc, #0x7f17071c], initialStates=0, keyboardViewDefs=[kzt{direction=null, id=#0x7f0b0166, isScalable=true, layoutId=#0x7f0e0346, type=BODY, touchable=true, defaultShow=true}, kzt{direction=null, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e01db, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, kzt{direction=LOCALE, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e04d8, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e05ce, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=17592186044419}, type=WIDGET, helpersCreated=[kkl@e005099, kkl@e071f5e, kkl@54b2f3f, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.9 fontWeightAdjustment=0}
+12-28 02:00:59.418  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.422  1467  1467 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():562 activateKeyboard(): type=prime, status=1, imeDef=kyj{stringId=password, language=und-Latn-x-password, languageTag=und-Latn-x-password, processedConditions={variant=qwerty, enable_access_points_in_password_number=false, enable_number_row=false, device=phone}, className=com.google.android.libraries.inputmethod.ime.password.PasswordIme, label=2132019061, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=kyb{}, processors=lac@38929bd, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kzl@14c8bb2, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}
+12-28 02:00:59.422  1467  1467 I AndroidIME: InputBundleManager.startInput():361 startInput() with kzp[keyboardType=prime, payload=null]
+12-28 02:00:59.423  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():104
+12-28 02:00:59.629  1467  1467 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1609 IPC IC_REQUEST_CURSOR_UPDATES took 205 ms
+12-28 02:00:59.629  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():122 shutdown()
+12-28 02:00:59.630  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.onActivate():70
+12-28 02:00:59.631  1467  1467 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():186 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-28 02:00:59.633  1467  1467 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():182 Unregister key sequence lsr{labelResId=2132020165, callback=cbb@6057d9a, lastModifier=2, keyCodes=[56], actions=[0]}
+12-28 02:00:59.633  1467  1467 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():182 Unregister key sequence lsr{labelResId=2132020165, callback=cbb@5550dc1, lastModifier=0, keyCodes=[317], actions=[0]}
+12-28 02:00:59.634  1467  1467 I HardKeyTracker: HardKeyTracker.registerKeySequence():138 Register key sequence lsr{labelResId=2132020165, callback=cbb@f9ee6, lastModifier=2, keyCodes=[56], actions=[0]}
+12-28 02:00:59.634  1467  1467 I HardKeyTracker: HardKeyTracker.registerKeySequence():138 Register key sequence lsr{labelResId=2132020165, callback=cbb@10e687d, lastModifier=0, keyCodes=[317], actions=[0]}
+12-28 02:00:59.634  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():100 cancelShutdown()
+12-28 02:00:59.634  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():112 syncLanguagePacks()
+12-28 02:00:59.634  1467  1467 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1023 onKeyboardActivated() [UD]
+12-28 02:00:59.635  1467  4143 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():161 maybeScheduleAutoPackDownloadForFallback()
+12-28 02:00:59.635  1467  4143 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():198 maybeScheduleAutoPackDownload() for language tag en-US
+12-28 02:00:59.635  1467  1467 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():322 Accessory input mode started: null
+12-28 02:00:59.635  1467  1467 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():160 keyboard accessory_candidates_consumer is not activated before!
+12-28 02:00:59.636  1467  1467 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():437 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-28 02:00:59.636  1467  1467 I ResizableKeyboardModeController: ResizableKeyboardModeController.getKeyboardBottomOffset():182 currentPrimeKeyboardType:SOFT keyboardBottomOffset:0 navBarHeight:126 isInLandscape:false
+12-28 02:00:59.636  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.636  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.636  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.637  1467  1467 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():801 interface koa is not activate
+12-28 02:00:59.637  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:00:59.638  1467  1467 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():469 No private IME option set to start voice input.
+12-28 02:00:59.644  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.644  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.644  1467  1467 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():166
+12-28 02:00:59.645  1467  1467 I WindowMetricsNotification: WindowMetricsNotification.notify():159 mub[bounds=Rect(0, 63 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0, isTrustable=true, displayId=0]; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-28 02:00:59.645  1467  1467 W View    : requestLayout() improperly called by com.google.android.apps.inputmethod.libs.proactivesuggestion.ProactiveSuggestionsHolderView{d41d411 V.E...... ......ID 0,0-970,116 #7f0b0481 app:id/key_pos_proactive_suggestions} during layout: running second layout pass
+12-28 02:00:59.646  1467  1467 W View    : requestLayout() improperly called by com.google.android.libraries.inputmethod.widgets.SoftKeyView{a9893e4 VFE...C.. ......ID 970,0-1080,116 #7f0b03ea app:id/key_pos_header_power_key} during layout: running second layout pass
+12-28 02:00:59.647  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.651  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.657  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():1524
+12-28 02:00:59.657  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():104
+12-28 02:00:59.671  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:00:59.672  4061  4061 I ImeTracker: team.notefold.dev:ca40dbbf: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-28 02:00:59.672  4061  4061 I ImeTracker: team.notefold.dev:ca40dbbf: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:00:59.678  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():122 shutdown()
+12-28 02:00:59.679  1467  1467 I AndroidIME: AbstractIme.onDeactivate():203 PasswordIme.onDeactivate()
+12-28 02:00:59.680  1467  1467 I ImeTracker: system_server:c71f83d8: onHidden
+12-28 02:00:59.680  1467  1467 W InputContextProxy: InputContextProxy.applyClientDiffInternal():957 Ignore [FetchSuggestions] diff due to stale request: 29<30, inputStateId=16, lastInputStateId=17
+12-28 02:00:59.681  1467  1467 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():312 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{ca11920 V.E...... .......D 0,0-1080,116}
+12-28 02:00:59.681  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.681  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.682  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.682  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.682  1467  1467 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():312 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{f0ba1cf V.E...... ........ 0,0-1080,641}
+12-28 02:00:59.682  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.682  1467  1467 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():86 Not show new language banner: not prime keyboard, or the extension not activated.
+12-28 02:00:59.682  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.682  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.682  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.693  4061  4061 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 02:00:59.693  4061  4061 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 02:00:59.699  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.699  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:00:59.751   681   710 I ImeTracker: system_server:c6c70709: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-28 02:00:59.925  4061  4061 I ImeTracker: system_server:c6c70709: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-28 02:00:59.958   681   802 I ImeTracker: team.notefold.dev:6d58d3dd: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:00:59.960  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:00:59.961  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:00:59.963  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:00:59.964  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:00:59.965   681  2553 I ImeTracker: system_server:7bffadbc: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:00:59.966   681   709 I ImeTracker: system_server:7bffadbc: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:00.010   681   710 I ImeTracker: system_server:94927284: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-28 02:01:00.033  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:00.037  4061  4061 I ImeTracker: team.notefold.dev:6d58d3dd: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:00.042  4061  4061 I ImeTracker: system_server:94927284: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-28 02:01:00.097  4061  4061 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@c3861cd
+12-28 02:01:00.109  4061  4097 D HWUI    : endAllActiveAnimators on 0x7aebc0254b90 (UnprojectedRipple) with handle 0x7aebb0279840
+12-28 02:01:00.135   681   710 I ImeTracker: system_server:3230526e: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-28 02:01:00.184   681   802 I ImeTracker: team.notefold.dev:729e354e: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:01:00.185  1467  1467 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():154 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-28 02:01:00.203  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:00.203  4061  4061 I ImeTracker: team.notefold.dev:729e354e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:00.216   681   997 I ImeTracker: system_server:bff92965: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:00.216  1063  1247 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-28 02:01:00.217   681   709 I ImeTracker: system_server:bff92965: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:00.228  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:01:00.233  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:01:00.237   681   997 I ImeTracker: system_server:a9ddcb6e: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:00.240   681   709 I ImeTracker: system_server:a9ddcb6e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:00.241  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:01:00.243  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:00.312  4061  4066 W am.notefold.dev: Suspending all threads took: 6.588ms
+12-28 02:01:00.339  4061  4066 I am.notefold.dev: Background concurrent mark compact GC freed 5762KB AllocSpace bytes, 10(428KB) LOS objects, 49% free, 8352KB/16MB, paused 6.924ms,3.073ms total 83.699ms
+12-28 02:01:00.627  4061  4061 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 02:01:00.627  4061  4061 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 02:01:01.002  1542  1542 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.audit.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-28 02:01:01.103   681   802 I ImeTracker: system_server:c1f66556: setFinished at PHASE_WM_GET_CONTROL_WITH_LEASH with STATUS_TIMEOUT
+12-28 02:01:01.191  4061  4061 D InsetsController: show(ime(), fromIme=false)
+12-28 02:01:01.191  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:01:01.192  4061  4061 I ImeTracker: team.notefold.dev:98249249: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-28 02:01:01.195  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:01:01.196  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, false)
+12-28 02:01:01.199  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:01.200  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-28 02:01:01.201  1467  1467 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-28 02:01:01.203  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:01.217  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1392 onStartInputView(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=10, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-28 02:01:01.218  1467  1467 I StylusEducationPopupDialog: StylusEducationPopupDialog.onEditorTappedWithStylus():71 Schedule to show first time education
+12-28 02:01:01.218  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():161 systemKeyboardHeightRatio:1.000000.
+12-28 02:01:01.347  4061  4061 I ImeTracker: team.notefold.dev:6e9d68b9: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-28 02:01:01.347  4061  4061 D InsetsController: show(ime(), fromIme=false)
+12-28 02:01:01.347  4061  4061 I ImeTracker: team.notefold.dev:6e9d68b9: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-28 02:01:01.366  1467  1467 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1609 IPC IC_GET_SURROUNDING_TEXT took 148 ms
+12-28 02:01:01.369  1467  1467 I AndroidIME: InputBundleManager.loadActiveInputBundleId():483 loadActiveInputBundleId: en-US, ime_english_united_states
+12-28 02:01:01.370  1467  1467 I AndroidIME: AbstractIme.onActivate():90 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=team.notefold.dev, inputType=20001, inputTypeString=Normal[MultiLine], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=42000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=10, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-28 02:01:01.371  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:01:01.372  1467  1473 W putmethod.latin: Missing inline cache for void hes.<init>(heq)
+12-28 02:01:01.373  1467  1473 W putmethod.latin: Missing inline cache for void hes.<init>(heq)
+12-28 02:01:01.373  1467  1473 W putmethod.latin: Missing inline cache for void hes.<init>(heq)
+12-28 02:01:01.373  1467  1473 W putmethod.latin: Missing inline cache for void hes.<init>(heq)
+12-28 02:01:01.373  1467  1467 I Delight5Facilitator: Delight5Facilitator.initializeForIme():729 initializeForIme() : Locale = [en_US], layout = qwerty
+12-28 02:01:01.374  1467  1467 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1256 inline flag updated to:false
+12-28 02:01:01.375  1467  1467 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1256 inline flag updated to:false
+12-28 02:01:01.376  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:01:01.376  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:01:01.390  1467  1467 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():562 activateKeyboard(): type=prime, status=0, imeDef=kyj{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={enable_number_row=false, device=phone}, className=com.google.android.libraries.inputmethod.ime.experiment.ExperimentImeWrapper, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=kyb{#0x7f0b021c=TypedValue{t=0x3/d=0x0 "writing_helper_enable_by_word_revert=false"}, #0x7f0b0222=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}, #0x7f0b0223=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.edittracker.EditTrackingImeWrapper"}, #0x7f0b0224=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}}, processors=lac@38929bd, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kzl@9acdf1f, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true}
+12-28 02:01:01.390  1467  1467 I KeyboardManager: KeyboardManager.requestKeyboard():248 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme_400_border_bottom4dp_display_size_adaptive_400_gsans_keyboard_mode_screen_size_5_5_light_noshadow_overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8ff-ff495d92-82b625f90d810779661adb8ce93b5ac5_phone_port_silkpopup_stylesheet
+12-28 02:01:01.393  1467  1467 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():212 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@a4a4e3b
+12-28 02:01:01.393  1467  1467 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():589 doActivateKeyboard(): prime
+12-28 02:01:01.396  1467  1473 W putmethod.latin: Missing inline cache for qxm com.google.android.apps.inputmethod.libs.latin5.LatinIme.e(android.view.inputmethod.EditorInfo, qqo)
+12-28 02:01:01.398  1467  1467 I KeyboardViewHelper: KeyboardViewHelper.getView():178 Get view with height ratio:1.000000
+12-28 02:01:01.426  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.426  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():131
+12-28 02:01:01.430  1467  1467 W Keyboard: Keyboard.getKeyboardViewHelper():597 null helper is returned: keyboardDef=kze{processedConditions={enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, enable_flick_symbols=false, variant=qwerty, device=phone, keyboard_mode=normal, show_secondary_digits=true, enable_preemptive_decode=true, rtl_layout=false}, globalConditions={global_theme_key=theme_400_border_bottom4dp_display_size_adaptive_400_gsans_keyboard_mode_screen_size_5_5_light_noshadow_overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8ff-ff495d92-82b625f90d810779661adb8ce93b5ac5_phone_port_silkpopup_stylesheet, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f17065e, #0x7f1708dc], initialStates=0, keyboardViewDefs=[kzt{direction=null, id=#0x7f0b0166, isScalable=true, layoutId=#0x7f0e0346, type=BODY, touchable=true, defaultShow=true}, kzt{direction=null, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e01db, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, kzt{direction=LOCALE, id=#0x7f0b0166, isScalable=false, layoutId=#0x7f0e04da, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e05ce, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=17592186044419}, type=WIDGET, helpersCreated=[kkl@ee0ccac, kkl@d1bbd75, kkl@607810a, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.9 fontWeightAdjustment=0}
+12-28 02:01:01.444  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.454  1467  1467 I AndroidIME: InputBundleManager.startInput():361 startInput() with kzp[keyboardType=prime, payload=null]
+12-28 02:01:01.455  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.onActivate():70
+12-28 02:01:01.460  1467  1467 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():182 Unregister key sequence lsr{labelResId=2132020165, callback=cbb@f9ee6, lastModifier=2, keyCodes=[56], actions=[0]}
+12-28 02:01:01.460  1467  1467 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():182 Unregister key sequence lsr{labelResId=2132020165, callback=cbb@10e687d, lastModifier=0, keyCodes=[317], actions=[0]}
+12-28 02:01:01.461  1467  1467 I HardKeyTracker: HardKeyTracker.registerKeySequence():138 Register key sequence lsr{labelResId=2132020165, callback=cbb@481f6bf, lastModifier=2, keyCodes=[56], actions=[0]}
+12-28 02:01:01.461  1467  1467 I HardKeyTracker: HardKeyTracker.registerKeySequence():138 Register key sequence lsr{labelResId=2132020165, callback=cbb@35ee0ea, lastModifier=0, keyCodes=[317], actions=[0]}
+12-28 02:01:01.464  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():100 cancelShutdown()
+12-28 02:01:01.465  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():112 syncLanguagePacks()
+12-28 02:01:01.465  1467  4143 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():161 maybeScheduleAutoPackDownloadForFallback()
+12-28 02:01:01.467  1467  1467 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1023 onKeyboardActivated() [UD]
+12-28 02:01:01.467  1467  4143 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():198 maybeScheduleAutoPackDownload() for language tag en-US
+12-28 02:01:01.472  1467  1467 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():322 Accessory input mode started: null
+12-28 02:01:01.473  1467  1467 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():160 keyboard accessory_candidates_consumer is not activated before!
+12-28 02:01:01.502  1467  1467 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():437 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-28 02:01:01.502  1467  1467 I ResizableKeyboardModeController: ResizableKeyboardModeController.getKeyboardBottomOffset():182 currentPrimeKeyboardType:SOFT keyboardBottomOffset:0 navBarHeight:126 isInLandscape:false
+12-28 02:01:01.502  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.504  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.504  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.505  1467  1467 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():801 interface koa is not activate
+12-28 02:01:01.509  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:01.511  1467  1467 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():469 No private IME option set to start voice input.
+12-28 02:01:01.557  4061  4061 I ImeTracker: team.notefold.dev:d192ec3a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-28 02:01:01.558  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:01.559  4061  4061 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@60d61d2
+12-28 02:01:01.578  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.578  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.578  1467  1467 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():166
+12-28 02:01:01.579  1467  1467 I WindowMetricsNotification: WindowMetricsNotification.notify():159 mub[bounds=Rect(0, 63 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0, isTrustable=true, displayId=0]; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-28 02:01:01.621  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:01.622  4061  4061 I ImeTracker: team.notefold.dev:47c8500a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-28 02:01:01.622  4061  4061 I ImeTracker: team.notefold.dev:47c8500a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:01.642  1467  1467 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():312 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{9a92d94 V.E...... ........ 0,0-1080,116}
+12-28 02:01:01.642  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.643  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.643  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.643  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.644  1467  1467 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():312 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{f0ba1cf V.E...... ........ 0,0-1080,641}
+12-28 02:01:01.644  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.645  1467  1467 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():96 Not show new language banner: no change in enabled input method entries
+12-28 02:01:01.645  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.645  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.645  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:01.648  1467  1874 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():521 setKeyboardLayout()
+12-28 02:01:01.667  4061  4061 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 02:01:01.667  4061  4061 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 02:01:01.863  3908  3909 I AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification artd has clients: 0
+12-28 02:01:01.864  3908  3909 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+12-28 02:01:01.870  3908  3909 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+12-28 02:01:01.968  4061  4061 W RemoteInputConnectionImpl: getSurroundingText on inactive InputConnection
+12-28 02:01:01.970  1467  1467 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1609 IPC IC_GET_SURROUNDING_TEXT took 324 ms
+12-28 02:01:02.001  4061  4061 I ImeTracker: team.notefold.dev:98249249: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-28 02:01:02.001  4061  4061 W RemoteInputConnectionImpl: getTextBeforeCursor on inactive InputConnection
+12-28 02:01:02.052  4061  4061 W RemoteInputConnectionImpl: getTextBeforeCursor on inactive InputConnection
+12-28 02:01:02.067  1467  1467 I StylusEducationPopupDialog: StylusEducationPopupDialog.showFirstTimeEducation():91 First time education not shown for null
+12-28 02:01:02.072  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():1524
+12-28 02:01:02.073  1467  1467 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():104
+12-28 02:01:02.073  1467  1467 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():122 shutdown()
+12-28 02:01:02.080   681   802 I ImeTracker: team.notefold.dev:55020c04: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:01:02.088  4061  4061 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-28 02:01:02.100  1467  1467 I InputBundle: InputBundle.consumeEvent():949 Skip consuming an event as keyboard status is 0
+12-28 02:01:02.104  1467  1467 I AndroidIME: AbstractIme.onDeactivate():203 LatinIme.onDeactivate()
+12-28 02:01:02.109  1467  1467 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():154 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-28 02:01:02.110  1467  1467 I ImeTracker: team.notefold.dev:d192ec3a: onHidden
+12-28 02:01:02.113  1467  1467 I InputBundle: InputBundle.consumeEvent():945 Skip consuming an event as imeStatus is 0
+12-28 02:01:02.116  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-28 02:01:02.116  1467  1467 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-28 02:01:02.118  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:02.127  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:02.127  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:02.127  4061  4061 I ImeTracker: team.notefold.dev:55020c04: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:02.129  1467  1467 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():46 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-28 02:01:02.131  4061  4061 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@1c27a26
+12-28 02:01:02.137  1467  1467 W InputContextProxy: InputContextProxy.applyClientDiffInternal():957 Ignore [FetchSuggestions] diff due to stale request: 35<36, inputStateId=21, lastInputStateId=22
+12-28 02:01:02.137  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:01:02.138   681  2507 I ImeTracker: system_server:9ce73a0e: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:02.140  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:01:02.141  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:01:02.142  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:02.143   681   709 I ImeTracker: system_server:9ce73a0e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:02.184   681   710 I ImeTracker: system_server:edafe1cc: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-28 02:01:02.202  4061  4061 I ImeTracker: system_server:edafe1cc: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-28 02:01:02.245  4061  4061 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@1ac9c8c
+12-28 02:01:02.266  4061  4097 D HWUI    : endAllActiveAnimators on 0x7aebc024e490 (UnprojectedRipple) with handle 0x7aebb0246990
+12-28 02:01:02.304   681   710 I ImeTracker: system_server:1ae33dfc: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-28 02:01:02.343   681   802 I ImeTracker: team.notefold.dev:5a69b7a3: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:01:02.346  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:02.347  4061  4061 I ImeTracker: team.notefold.dev:5a69b7a3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:02.355  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:01:02.356   681  1764 I ImeTracker: system_server:b3b888d3: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:02.356  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:01:02.357  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:01:02.357  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:02.358   681   709 I ImeTracker: system_server:b3b888d3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:02.384   681   710 I ImeTracker: system_server:c5aebc48: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-28 02:01:02.616  1467  1467 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():154 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-28 02:01:02.624   681  2477 I ImeTracker: system_server:5d387a48: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:02.626   681   709 I ImeTracker: system_server:5d387a48: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:02.678  4061  4061 I ImeTracker: system_server:c5aebc48: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-28 02:01:03.235   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 02:01:03.236   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 02:01:03.236   681   838 D InetDiagMessage: Destroyed live tcp sockets for uids={10150} in 1ms
+12-28 02:01:03.236   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 02:01:03.237   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 02:01:03.237   681   838 D InetDiagMessage: Destroyed live tcp sockets for uids={20150} in 1ms
+12-28 02:01:03.238   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 02:01:03.238   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 02:01:03.238   681   838 D InetDiagMessage: Destroyed live tcp sockets for uids={10140} in 1ms
+12-28 02:01:03.238   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 02:01:03.238   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 02:01:03.238   681   838 D InetDiagMessage: Destroyed live tcp sockets for uids={20140} in 0ms
+12-28 02:01:03.516  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:03.517  4061  4061 I ImeTracker: team.notefold.dev:ba7a2c2f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-28 02:01:03.517  4061  4061 I ImeTracker: team.notefold.dev:ba7a2c2f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:03.534  4061  4061 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-28 02:01:03.534  4061  4061 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-28 02:01:03.901   681   802 I ImeTracker: team.notefold.dev:8112b382: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:01:03.905  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:03.906  4061  4061 I ImeTracker: team.notefold.dev:8112b382: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:03.912  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:01:03.916  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:01:03.917  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:01:03.918   681  2477 I ImeTracker: system_server:d127b632: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:03.922  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:03.925   681   709 I ImeTracker: system_server:d127b632: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:03.953  1467  1467 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [kig->jjs] takes 26ms
+12-28 02:01:04.030  4061  4061 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@bf9755f
+12-28 02:01:04.047  4061  4097 D HWUI    : endAllActiveAnimators on 0x7aebc02d9180 (UnprojectedRipple) with handle 0x7aebb02769f0
+12-28 02:01:04.109   681   802 I ImeTracker: team.notefold.dev:d76b9ef: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:01:04.110  4061  4061 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:04.110  4061  4061 I ImeTracker: team.notefold.dev:d76b9ef: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:04.112  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:01:04.115   681  2477 I ImeTracker: system_server:671c2632: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:04.119  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:01:04.120  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=team.notefold.dev, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:01:04.124   681   709 I ImeTracker: system_server:671c2632: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:04.125  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:04.263   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-28 02:01:04.264   681   838 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-28 02:01:04.264   681   838 D InetDiagMessage: Destroyed live tcp sockets for uids={10095} in 1ms
+12-28 02:01:04.367   681  1783 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c99406c6 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-28 02:01:04.375   551  1157 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 02:01:04.379   944  1107 I ndroid.systemui: AssetManager2(0x7aeb202692f8) locale list changing from [] to [en-US]
+12-28 02:01:04.382  4061  4061 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@dc29cd in: PAUSED
+12-28 02:01:04.382  4061  4061 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=team.notefold.MainActivity@dc29cd
+12-28 02:01:04.392  4178  4193 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-28 02:01:04.393  4178  4193 I EGL_emulation: Opening libGLESv2_emulation.so
+12-28 02:01:04.397   551   551 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 02:01:04.405  4178  4193 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.409   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.410   681   709 W IPCThreadState: Sending oneway calls to frozen process.
+12-28 02:01:04.495   944  1026 I ndroid.systemui: AssetManager2(0x7aeb20269f78) locale list changing from [] to [en-US]
+12-28 02:01:04.577   944  1026 I ndroid.systemui: AssetManager2(0x7aeb20265798) locale list changing from [] to [en-US]
+12-28 02:01:04.590   551   738 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-28 02:01:04.603  1079  1079 D ViewRootImpl: Skipping stats log for color mode
+12-28 02:01:04.609  1079  1079 D StatsLog: LAUNCHER_ONRESUME
+12-28 02:01:04.616  1079  1079 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-28 02:01:04.617  1079  1136 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-28 02:01:04.640  1595  1930 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-28 02:01:04.640  1595  1930 I AiAiEcho: EchoTargets:
+12-28 02:01:04.640  1595  1930 I AiAiEcho: Filtered by AiAi flag check:
+12-28 02:01:04.640  1595  1930 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-28 02:01:04.640  1595  1930 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-28 02:01:04.640  1595  1930 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-28 02:01:04.645  1079  1079 D BaseDepthController: setSurface:
+12-28 02:01:04.645  1079  1079 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-28 02:01:04.645  1079  1079 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xf255aeb
+12-28 02:01:04.659  1079  1091 W System  : A resource failed to call release.
+12-28 02:01:04.659  1079  1091 W System  : A resource failed to call release.
+12-28 02:01:04.659  1079  1091 W System  : A resource failed to call release.
+12-28 02:01:04.671  1079  1079 I NotificationListener: Handling notification state refresh for com.android.vending#0
+12-28 02:01:04.671  1079  1079 I NotificationListener: Handling notification state refresh for com.android.systemui#0
+12-28 02:01:04.671  1079  1079 I NotificationListener: Handling notification state refresh for com.android.systemui#0
+12-28 02:01:04.671  1079  1079 I NotificationListener: Handling notification state refresh for android#0
+12-28 02:01:04.676  1079  1079 D SsBaseTemplateCard: No text view can be set up
+12-28 02:01:04.676  1079  1079 D SsBaseTemplateCard: Passed-in item info is null
+12-28 02:01:04.676  1079  1079 D SsBaseTemplateCard: Passed-in item info is null
+12-28 02:01:04.676  1079  1079 D SsBaseTemplateCard: Passed-in item info is null
+12-28 02:01:04.676  1079  1079 I SsBaseTemplateCard: Secondary card pane is null
+12-28 02:01:04.701  4061  4061 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-28 02:01:04.714  1079  1079 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-28 02:01:04.714  1079  1079 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:22)
+12-28 02:01:04.714  1079  1079 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:11)
+12-28 02:01:04.714  1079  1079 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:339)
+12-28 02:01:04.716  1079  1079 D b/311077782: LauncherAnimationRunner.setAnimation
+12-28 02:01:04.721  4061  4097 D HWUI    : endAllActiveAnimators on 0x7aebc02b3ad0 (UnprojectedRipple) with handle 0x7aebb024a560
+12-28 02:01:04.736  4061  4061 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@dc29cd in: STOPPED
+12-28 02:01:04.737  4061  4061 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=team.notefold.MainActivity@dc29cd
+12-28 02:01:04.738   681   802 I ImeTracker: com.google.android.apps.nexuslauncher:bb28c6f6: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-28 02:01:04.746  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-28 02:01:04.746  1079  1079 D InsetsController: hide(ime(), fromIme=false)
+12-28 02:01:04.746  1079  1079 I ImeTracker: com.google.android.apps.nexuslauncher:bb28c6f6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-28 02:01:04.748  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-28 02:01:04.752   681  1764 I ImeTracker: system_server:577766e8: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-28 02:01:04.753  1467  1467 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-28 02:01:04.757  1467  1467 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-28 02:01:04.759   681   709 I ImeTracker: system_server:577766e8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 02:01:04.803  4061  4061 D LifecycleMonitor: Lifecycle status change: team.notefold.MainActivity@dc29cd in: DESTROYED
+12-28 02:01:04.804  4061  4061 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-28 02:01:04.804  4061  4061 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@f4de2fe
+12-28 02:01:04.821  4061  4088 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@c9ef5a3]
+12-28 02:01:04.841  4061  4061 D ViewRootImpl: Skipping stats log for color mode
+12-28 02:01:04.891  4061  4088 I TestRunner: finished: reconcileFieldsMissingFromTheRemoteCandidate(team.notefold.DeviceFlowTest)

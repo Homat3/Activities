@@ -35,7 +35,7 @@ team.notefold.test.app-graphics-path-1.0.1-33 D:\Kits\Gradle\caches\8.10.2\trans
 team.notefold.test.app-sqlite-framework-2.4.0-34 D:\Kits\Gradle\caches\8.10.2\transforms\f29b091f39b5b9f3981cbe44aed74513\transformed\sqlite-framework-2.4.0\res
 team.notefold.test.app-ui-test-release-35 D:\Kits\Gradle\caches\8.10.2\transforms\f2ce1ea7da275a4a3c5df5091dc13cf2\transformed\ui-test-release\res
 team.notefold.test.app-ui-geometry-release-36 D:\Kits\Gradle\caches\8.10.2\transforms\fcdab01f4d2b651a004b392cf3c7bdb7\transformed\ui-geometry-release\res
-team.notefold.test.app-androidTest-37 E:\Documents\PersonalProjects\Programming\Activities\src\app\build\generated\res\resValues\androidTest\debug
-team.notefold.test.app-mergeDebugAndroidTestResources-38 E:\Documents\PersonalProjects\Programming\Activities\src\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-team.notefold.test.app-mergeDebugAndroidTestResources-39 E:\Documents\PersonalProjects\Programming\Activities\src\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-team.notefold.test.app-debugAndroidTest-40 E:\Documents\PersonalProjects\Programming\Activities\src\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+team.notefold.test.app-androidTest-37 E:\Documents\PersonalProjects\Programming\Activities\app\build\generated\res\resValues\androidTest\debug
+team.notefold.test.app-mergeDebugAndroidTestResources-38 E:\Documents\PersonalProjects\Programming\Activities\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+team.notefold.test.app-mergeDebugAndroidTestResources-39 E:\Documents\PersonalProjects\Programming\Activities\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+team.notefold.test.app-debugAndroidTest-40 E:\Documents\PersonalProjects\Programming\Activities\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

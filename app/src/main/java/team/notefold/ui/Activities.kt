@@ -63,7 +63,7 @@ import kotlinx.coroutines.withContext
 }
 @Composable private fun Welcome(vm:NoteModel) {
     val today=LocalDate.now()
-    Column(Modifier.fillMaxWidth().clip(Round).background(Brush.linearGradient(listOf(Color(0xff353DB8),Color(0xff545CDC))))
+    Column(Modifier.fillMaxWidth().testTag("emptyWelcome").clip(Round).background(Brush.linearGradient(listOf(Color(0xff353DB8),Color(0xff545CDC))))
         .padding(horizontal=20.dp,vertical=19.dp),verticalArrangement=Arrangement.spacedBy(14.dp)){
         RowLine {
             Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(10.dp)){
@@ -74,7 +74,7 @@ import kotlinx.coroutines.withContext
         }
         Button(onClick={vm.begin()},modifier=Modifier.fillMaxWidth().heightIn(min=48.dp),shape=Small,
             colors=ButtonDefaults.buttonColors(containerColor=White,contentColor=Blue)){
-            Icon(Icons.Default.Add,null);Spacer(Modifier.width(5.dp));CopyText("录入第一份通知",color=Blue,bold=true)
+            Icon(Icons.Default.Add,null);Spacer(Modifier.width(5.dp));CopyText("录入第一份活动",color=Blue,bold=true)
         }
     }
 }
@@ -140,26 +140,7 @@ import kotlinx.coroutines.withContext
         }
     }
 }
-@Composable private fun EmptyExamples(vm:NoteModel) {
-    Panel {
-        RowLine { Badge("试一试",Peach,Warm); CopyText("城市漫步摄影课",Modifier.weight(1f),bold=true) }
-        Hint("原通知安排在图书馆东厅。收到新通知后，检查只有地点改到了美术馆西厅。")
-        RowLine {
-            Secondary("试用完整源文",Modifier.weight(1f)){vm.begin(LocalNotice.example())}
-            Secondary("体验连续追问",Modifier.weight(1f)){vm.begin(LocalNotice.example(ask=true))}
-        }
-    }
-    Spacer(Modifier.height(12.dp))
-    Panel {
-        RowLine {
-            Icon(Icons.Default.Edit,null,tint=Blue)
-            CopyText("也可以自己填",Modifier.weight(1f),bold=true)
-            TextLink("手动创建"){vm.begin(manual=true)}
-        }
-        Hint("支持粘贴、导入纯文本和识别图片。所有活动都要经过你核对后才保存。")
-    }
-}
-@Composable fun ActivityList(vm:NoteModel,items:List<Activity>,drafts:List<Draft>){
+@Composable fun ActivityList(vm:NoteModel,items:List<Activity>){
     val query=vm.query
     val scope=vm.scope
     val guide by vm.guide.collectAsState()
@@ -180,17 +161,8 @@ import kotlinx.coroutines.withContext
     }
     LazyColumn(Modifier.fillMaxSize().testTag("activityList"),state=listState,contentPadding=PaddingValues(start=18.dp,end=18.dp,top=6.dp,bottom=22.dp),
         verticalArrangement=Arrangement.spacedBy(13.dp)){
-        if(items.isEmpty() && vm.query.isBlank() && vm.scope==Scope.ALL){
-            if(guide?.baseDone==false)item{GuideHint("点击“新建”或“录入第一份通知”，从一份活动通知开始。")}
+        if(items.isEmpty()){
             item{Welcome(vm)}
-            if(drafts.isNotEmpty())item {
-                Panel(Modifier.clickable{vm.go(Page.DRAFTS)},Mint,14){
-                    RowLine{CopyText("有 ${drafts.size} 份草稿待处理",Modifier.weight(1f),Good,14,true)
-                        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight,null,tint=Good)}
-                }
-            }
-            item{EmptyExamples(vm)}
-            item{Hint(if(vm.config.cloud)"云端模式已选，发送前会展示本次内容。" else "当前使用本机解析。可在设置中启用云端 AI。")}
         }else{
             if(guide?.baseDone==false)item{GuideHint("点击“新建”，从一份活动通知开始。")}
             item{Search(vm)}
